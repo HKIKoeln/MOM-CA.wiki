@@ -24,7 +24,7 @@ On a production server, open a suoder terminal (assuming that the name of the su
 
 Checkout the actual source code from the git repository into a directory called _mom.XRX_ with the following command:
 
-`git clone https://github.com/icaruseu/mom-ca.git mom.XRX`
+`git clone https://github.com/HKIKoeln/MOM-CA.git mom.XRX`
 
 # Configure the XRX Server
 
