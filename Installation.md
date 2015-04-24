@@ -1,0 +1,88 @@
+# Setup Your Linux Environment
+
+Install _Java 6_ on your machine. E.g. on Ubuntu with:
+
+`sudo apt-get install openjdk-6-jdk`
+
+Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
+
+`export JAVA_HOME="/usr/lib/jvm/default-java"`
+
+Install _git_ and _ant_ on your machine:
+
+`sudo apt-get install ant`
+
+`sudo apt-get install git`
+
+On a production server, open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with:
+
+`sudo -u exist -i`
+
+**MOM-CA currently works with Java version 6 only!**
+
+# Checkout the XRX Source Code
+
+Checkout the actual source code from the git repository into a directory called _mom.XRX_ with the following command:
+
+`git clone https://github.com/icaruseu/mom-ca.git mom.XRX`
+
+# Configure the XRX Server
+
+Move into the created directory _mom.XRX_. Here you can find a configuration file called _build.properties.xml_ for server and project configuration.
+```xml
+<XRX>
+  <!-- ################################ XRX Project Settings ################################ -->
+  <project-name>mom</project-name>
+  <deploy>core/**,mom/**</deploy>
+  <password></password>
+
+
+  <!-- ################################ Java Settings ################################ -->
+  <java>
+    <initmemory>256</initmemory>
+    <maxmemory>6144</maxmemory>
+  </java>
+
+
+  <!-- ################################ eXist Settings ################################ -->
+  <exist>
+    <cache-size>256</cache-size>
+    <collection-cache>256</collection-cache>
+    <lucene-buffer>256</lucene-buffer>
+    <backup-cron-trigger>0 0 4 * * ?</backup-cron-trigger>
+    <revision></revision>
+  </exist>
+
+  <!-- ################################ Jetty Settings ################################ -->
+  <jetty>
+    <port>8181</port>
+    <port-ssl>8444</port-ssl>
+    <servername>localhost</servername>
+  </jetty>
+</XRX>
+```
+
+For more information see the [MOM-CA configuration guide](./Configuration).
+
+# Install the XRX Server
+Install the XRX environment by calling the following ant task:
+
+`ant install`
+
+# Start and Stop the XRX Server
+
+Start the server with:
+
+`ant start`
+
+Restart the server with:
+
+`ant restart`
+
+Stop the server with:
+
+`ant stop`
+
+After starting the server, the MOM-CA homepage is reachable under <http://localhost:8181>  (assuming that you configured port _8181_ in _build.properties.xml_ and installed the platform on a _localhost_).
+
+The eXist administration tools are available under <http://localhost:8181/apps/dashboard/>.
