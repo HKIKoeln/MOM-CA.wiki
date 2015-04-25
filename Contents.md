@@ -1,5 +1,3 @@
-## Contents
-
 ### Software
 
 * [Installation](https://github.com/HKIKoeln/MOM-CA/wiki/Installation)
