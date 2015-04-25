@@ -1,6 +1,6 @@
 # Bildeditor – Annotationen und Bildauschnitte erzeugen
 
-_von Andre Streicher (VdU)_
+_Andre Streicher (VdU)_
 
 Angemeldete Benutzer bekommen ein Bildbearbeitungswerkzeug zur Verfügung gestellt, das vier Dinge ermöglicht:
 
