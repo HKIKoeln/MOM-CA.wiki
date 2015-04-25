@@ -36,7 +36,7 @@ Checkout the actual source code from the git repository into a directory called 
 
 `git clone https://github.com/HKIKoeln/MOM-CA.git mom.XRX`
 
-In Windows, use the _Git Bash_ to do this. Use the standard console in Linux.
+In Windows, use the _Git Bash_ to do this.
 
 # Configure the XRX Server
 
