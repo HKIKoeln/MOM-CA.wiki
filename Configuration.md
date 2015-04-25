@@ -11,20 +11,17 @@ MOM-CA is an XRX application running in an [eXist Native XML Database](http://ex
   <deploy>core/**,mom/**</deploy>
   <password>admin</password>
 
-
   <!-- ########## OS Settings ########## -->
   <os>
     <arch>64</arch>
     <!--arch>32</arch-->
   </os>
 
-
   <!-- ########## Java Settings ########## -->
   <java>
     <initmemory>256</initmemory>
     <maxmemory>512</maxmemory>
   </java>
-
 
   <!-- ########## eXist Settings ########## -->
   <exist>
