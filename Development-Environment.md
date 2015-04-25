@@ -12,7 +12,7 @@ Install the Eclipse IDE on your Linux computer. Eclipse is available as a standa
 
 # Create a New Workspace
 
-![Create Workspace](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-workspace.gif)
+![Create Workspace](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-workspace.gif)
 
 Open Eclipse. A dialog appears where you are asked to open a so called _workspace_. Choose a new workspace, e.g. _/home/jochen/XRX_, and press the OK button.
 
@@ -22,11 +22,11 @@ Open a terminal and move into the new created workspace _/home/jochen/XRX_. Inst
 
 # Import MOM-CA into the Workspace
 
-![Import MOM-CA Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-menu.gif)
+![Import MOM-CA Menu](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-import-project-menu.gif)
 
-![Import MOM-CA Dialog 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog1.gif)
+![Import MOM-CA Dialog 1](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-import-project-dialog1.gif)
 
-![Import MOM-CA Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog2.gif)
+![Import MOM-CA Dialog 2](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-import-project-dialog2.gif)
 
 Select **File > Import... > General > Existing Projects into Workspace > Next > Browse... > Finish >** to import the MOM-CA source code into the workspace.
 
@@ -34,15 +34,15 @@ Select **File > Import... > General > Existing Projects into Workspace > Next > 
 
 The [XQuery Development Toolkit (XQDT)](https://wiki.eclipse.org/XQDT/Installation) Eclipse plugin has to be manually installed to support XQuery syntax highlighting.
 
-![Import Software Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-menu.gif)
+![Import Software Menu](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-install-software-menu.gif)
 
-![Install Software Dialog 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog1.gif)
+![Install Software Dialog 1](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-install-software-dialog1.gif)
 
-![Install Software Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog2.gif)
+![Install Software Dialog 2](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-install-software-dialog2.gif)
 
 Select **Help > Install New Software... > Add... >** and specify the plugin name _XQDT_ and the URL of the plugin repository: [http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/](http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/).
 
-![Install Software Dialog 3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog3.gif)
+![Install Software Dialog 3](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-install-software-dialog3.gif)
 
 Select the **XQDT Core >** package only and follow the further instructions provided by the installation wizard.
 
@@ -50,50 +50,50 @@ Select the **XQDT Core >** package only and follow the further instructions prov
 
 Also the web development tools for XML, XML Schema, XSLT and JavaScript development have to be installed manually.
 
-![Import Software Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-menu.gif)
+![Import Software Menu](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-install-software-menu.gif)
 
-![Import Software Selectbox](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-selectbox.gif)
+![Import Software Selectbox](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-install-software-selectbox.gif)
 
 Select **Help > Install new Software... >** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository directly from the select-box.
 
-![Install Software Dialog 4](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog4.gif)
+![Install Software Dialog 4](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-install-software-dialog4.gif)
 
-![Install Software Dialog 5](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog5.gif)
+![Install Software Dialog 5](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-install-software-dialog5.gif)
 
 Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editors and Tools, Eclipse XSL Developer Tools, JavaScript Development Tools) >** and follow the further instructions provided by the installation wizard.
 
 # Configure the XQuery Editor 1
 
-![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-menu.gif)
+![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-xquery-editor-menu.gif)
 
-![Eclipse XQuery Editor Dialog 3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog3.gif)
+![Eclipse XQuery Editor Dialog 3](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-xquery-editor-dialog3.gif)
 
 * Select **Window > Preferences > General > Editors > File Associations >**.
 * Select the upper **Add... >** button and add a new file type _*.xqm_.
 * Select the lower **Add... >** button and associate the _XQuery Editor_ with the _*.xqm_ file type. 
 
-![Eclipse XQuery Editor Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog2.gif)
+![Eclipse XQuery Editor Dialog 2](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-xquery-editor-dialog2.gif)
 
 Since the MOM-CA software often uses XQuery snippets inside XML files it may be useful to also set the _XQuery Editor_ as the default editor for XML documents to have the XQuery code parts highlighted in the right way. Highlighting an XML document with an XQuery editor works correctly since an XML document is also a valid XQuery document according to the XQuery specification.
 
-![Eclipse XQuery Editor Context Menu 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-contextmenu1.gif)
+![Eclipse XQuery Editor Context Menu 1](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-xquery-editor-contextmenu1.gif)
 
-![Eclipse XQuery Editor Context Menu 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-contextmenu2.gif)
+![Eclipse XQuery Editor Context Menu 2](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-xquery-editor-contextmenu2.gif)
 
 One can later switch between the _XQuery Editor_ and the _XML Editor_ with a right click (context menu) on an XML file if desired.
 
 # Configure the XQuery Editor 2
 
-![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-menu.gif)
+![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-xquery-editor-menu.gif)
 
-![Eclipse XQuery Editor Dialog 4](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog4.gif)
+![Eclipse XQuery Editor Dialog 4](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-xquery-editor-dialog4.gif)
 
 Select **Window > Preferences > XQuery > Editor >** and choose a value of 2 for the _Indentation size_ as well as for the _Displayed tab size_. **It is important that all MOM-CA developers use the same tab size (spaces only and size 2). Otherwise the github code diff view is not working in the right way.**
 
 # Configure the Text Editors
 
-![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-menu.gif)
+![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-xquery-editor-menu.gif)
 
-![Eclipse Text Editors Dialog 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-text-editors-dialog1.gif)
+![Eclipse Text Editors Dialog 1](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/eclipse-text-editors-dialog1.gif)
 
 Select **Window > Preferences > General > Editors > Text Editors >** and choose a value of 2 for _Displayed tab width_ and select the _Insert spaces for tabs_ option. **It is important that all MOM-CA developers use the same tab size (spaces only and size 2). Otherwise the github code diff view is not working in the right way.**
