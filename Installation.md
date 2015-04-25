@@ -42,7 +42,7 @@ In Windows, use the _Git Bash_ to do this.
 
 # Configure the XRX Server
 
-In Windows, open a Command Prompt now, e.g., by typing in `cmd` into the Windows search. It is very important to Run the Command Prompt as Administrator! To do so, right-click on the Command Prompt icon and select 'Run as Administrator'. In Linux, use a standard console for all following steps.
+In Windows, [open a Command Prompt](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window) now, e.g., by typing in `cmd` into the Windows search. It is very important to Run the Command Prompt as Administrator! To do so, right-click on the Command Prompt icon and select 'Run as Administrator'. In Linux, use a standard console for all following steps.
 
 Move into the created directory _mom.XRX_. Here you can find a configuration file called _build.properties.xml_ for server and project configuration.
 ```xml
