@@ -54,6 +54,12 @@ Move into the created directory _mom.XRX_. Here you can find a configuration fil
   <deploy>core/**,mom/**</deploy>
   <password>admin</password>
 
+  <!-- ########## OS Settings ########## -->
+  <os>
+    <arch>64</arch>
+    <!--arch>32</arch-->
+  </os>
+
   <!-- ########## Java Settings ########## -->
   <java>
     <initmemory>256</initmemory>
