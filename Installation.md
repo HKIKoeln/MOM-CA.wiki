@@ -26,9 +26,11 @@ On a production server, open a suoder terminal (assuming that the name of the su
 
 ## Windows
 
-Download and install [GitHub for Windows](https://windows.github.com/)
+Download and install [GitHub for Windows](https://windows.github.com/).
 
+Download and install [Java JDK 6 for Windows](http://www.oracle.com/technetwork/java/javaee/downloads/java-ee-sdk-6u3-jdk-6u29-downloads-523388.html).
 
+Download and install [Ant for Windows](https://code.google.com/p/winant/).
 
 # Checkout the XRX Source Code
 
