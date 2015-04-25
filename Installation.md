@@ -27,9 +27,7 @@ On a production server, open a suoder terminal (assuming that the name of the su
 ## Windows
 
 1. Download and install [GitHub for Windows](https://windows.github.com/).
-
 2. Download and install [Java JDK 6 for Windows](http://www.oracle.com/technetwork/java/javaee/downloads/java-ee-sdk-6u3-jdk-6u29-downloads-523388.html).
-
 3. Download and install [Ant for Windows](https://code.google.com/p/winant/). The WinAnt installer will ask you for a Java JDK. Specify the path where you have installed the _Java JDK 6_ in step 2, e.g., _C:\glassfish3\jdk_.
 
 # Checkout the XRX Source Code
@@ -38,7 +36,11 @@ Checkout the actual source code from the git repository into a directory called 
 
 `git clone https://github.com/HKIKoeln/MOM-CA.git mom.XRX`
 
+In Windows, use the _Git Bash_ to do this. Use the standard console in Linux.
+
 # Configure the XRX Server
+
+In Windows, open a Command Prompt now, e.g., by typing in `cmd` into the Windows search. It is very important to Run the Command Prompt as Administrator! To do so, right-click on the Command Prompt icon and select 'Run as Administrator'. In Linux, use a standard console for all following steps.
 
 Move into the created directory _mom.XRX_. Here you can find a configuration file called _build.properties.xml_ for server and project configuration.
 ```xml
