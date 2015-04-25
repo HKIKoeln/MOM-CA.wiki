@@ -46,30 +46,39 @@ For Windows, [open a Command Prompt](http://windows.microsoft.com/en-us/windows-
 
 Move into the created directory _mom.XRX_. Here you can find a configuration file called _build.properties.xml_ for server and project configuration.
 ```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- @author: Jochen Graf -->
 <XRX>
-  <!-- ################################ XRX Project Settings ################################ -->
+  <!-- ########## XRX Project Settings ########## -->
   <project-name>mom</project-name>
   <deploy>core/**,mom/**</deploy>
-  <password></password>
+  <password>admin</password>
 
 
-  <!-- ################################ Java Settings ################################ -->
+  <!-- ########## OS Settings ########## -->
+  <os>
+    <arch>64</arch>
+    <!--arch>32</arch-->
+  </os>
+
+
+  <!-- ########## Java Settings ########## -->
   <java>
     <initmemory>256</initmemory>
-    <maxmemory>6144</maxmemory>
+    <maxmemory>512</maxmemory>
   </java>
 
 
-  <!-- ################################ eXist Settings ################################ -->
+  <!-- ########## eXist Settings ########## -->
   <exist>
-    <cache-size>256</cache-size>
-    <collection-cache>256</collection-cache>
-    <lucene-buffer>256</lucene-buffer>
+    <cache-size>64</cache-size>
+    <collection-cache>64</collection-cache>
+    <lucene-buffer>64</lucene-buffer>
     <backup-cron-trigger>0 0 4 * * ?</backup-cron-trigger>
     <revision></revision>
   </exist>
 
-  <!-- ################################ Jetty Settings ################################ -->
+  <!-- ########## Jetty Settings ########## -->
   <jetty>
     <port>8181</port>
     <port-ssl>8444</port-ssl>
