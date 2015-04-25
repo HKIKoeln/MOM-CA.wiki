@@ -1,8 +1,10 @@
 _Jochen Graf (ENArC)_
 
-# Setup Your Linux Environment
+# Setup Your Computer / Server
 
-Install _Java 6_ on your machine. E.g. on Ubuntu with:
+## Linux
+
+Install a _Java JDK 6_ on your machine. E.g. on Ubuntu with:
 
 `sudo apt-get install openjdk-6-jdk`
 
@@ -19,6 +21,8 @@ Install _git_ and _ant_ on your machine:
 On a production server, open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with:
 
 `sudo -u exist -i`
+
+## Windows
 
 **MOM-CA currently works with Java version 6 only!**
 
