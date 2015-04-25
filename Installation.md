@@ -1,3 +1,5 @@
+_Jochen Graf (ENArC)_
+
 # Setup Your Linux Environment
 
 Install _Java 6_ on your machine. E.g. on Ubuntu with:
