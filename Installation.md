@@ -2,6 +2,8 @@ _Jochen Graf (ENArC)_
 
 # Setup Your Computer / Server
 
+**MOM-CA currently works with Java version 6 only!**
+
 ## Linux
 
 Install a _Java JDK 6_ on your machine. E.g. on Ubuntu with:
@@ -24,7 +26,9 @@ On a production server, open a suoder terminal (assuming that the name of the su
 
 ## Windows
 
-**MOM-CA currently works with Java version 6 only!**
+Download and install [GitHub for Windows](https://windows.github.com/)
+
+
 
 # Checkout the XRX Source Code
 
