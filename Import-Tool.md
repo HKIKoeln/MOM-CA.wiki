@@ -1,4 +1,7 @@
 # Import Tool
+
+_Andre Streicher (VdU)_
+
 Die Daten für den VDU Import kommen aus den unterschiedlichen Archiven und Instituten und besitzen daher verschiedene Ausgangsformate. Zur Vereinheitlichung und konsistenten Datenhaltung ist ein EAD- Datenschema erarbeitet worden. Die jeweiligen Metadaten, die in die Plattform integriert werden, müssen gegen dieses Schema validiert werden. Für den Import stehen innerhalb des VdU Systems mehrere Möglichkeiten und Benutzeroberflächen bereit, die eine relativ unkomplizierte Integration der Daten durch die Archive und Institutionen in die Plattform ermöglicht. Schlussendlich sind die Daten auf der VdU Platform nach dem CEI- Datenschema von Monasterium enkodiert. Dahingehend besteht die Möglichkeit die Daten in einem CEI- Format, in einer Excel Tabelle oder im VdU EAD- Format zu integrieren.
 
 ![Import Tool](http://test)
