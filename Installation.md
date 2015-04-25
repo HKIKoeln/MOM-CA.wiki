@@ -27,7 +27,9 @@ On a production server, open a suoder terminal (assuming that the name of the su
 ## Windows
 
 1. Download and install [GitHub for Windows](https://windows.github.com/).
+
 2. Download and install [Java JDK 6 for Windows](http://www.oracle.com/technetwork/java/javaee/downloads/java-ee-sdk-6u3-jdk-6u29-downloads-523388.html).
+
 3. Download and install [Ant for Windows](https://code.google.com/p/winant/). The WinAnt installer will ask you for a Java JDK. Specify the path where you have installed the _Java JDK 6_ in step 2, e.g., _C:\glassfish3\jdk_.
 
 # Checkout the XRX Source Code
