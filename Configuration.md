@@ -13,8 +13,10 @@ MOM-CA is an XRX application running in an [eXist Native XML Database](http://ex
 
   <!-- ########## OS Settings ########## -->
   <os>
-    <arch>64</arch>
-    <!--arch>32</arch-->
+    <windows>
+      <arch>64</arch>
+      <!--arch>32</arch-->
+    </windows>
   </os>
 
   <!-- ########## Java Settings ########## -->
