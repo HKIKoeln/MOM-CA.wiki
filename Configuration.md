@@ -16,6 +16,7 @@ MOM-CA is an XRX application running in an [eXist Native XML Database](http://ex
     <windows>
       <arch>64</arch>
       <!--arch>32</arch-->
+      <serviceName>mom.XRX-1</serviceName>
     </windows>
   </os>
 
