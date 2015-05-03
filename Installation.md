@@ -56,8 +56,10 @@ Move into the created directory _mom.XRX_. Here you can find a configuration fil
 
   <!-- ########## OS Settings ########## -->
   <os>
-    <arch>64</arch>
-    <!--arch>32</arch-->
+    <windows>
+      <arch>64</arch>
+      <!--arch>32</arch-->
+    </windows>
   </os>
 
   <!-- ########## Java Settings ########## -->
