@@ -18,14 +18,22 @@ The environment is used in two situations so far:
 ### Motivation
 The collection environment makes it possible to create, edit and publish digital-born charter books. The overall motivation to develop such a collection environment was, that there might be different, domain-specific views on one charter. A codicologist, a mediaevalist, an archivist or an art-historian may all have different interpretative views on one and the same charter. So far, there were mainly archival charter descriptions available in MOM-CA that appeared in the original context of their archival fonds. With the integration of a collection envrionment, different interpretative descriptions of one and the same charter may exist parallely in MOM-CA. Those charters can be organized in their own thematic context, that is, in collections.
 
+[Bild 3]
+
 ### Example
-In the following, an example of a charter collection called "[Pope Innocent III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example in no way claims to be a sensful charter book about this pope, but it exemplary explains how to generally collect charters in MOM-CA and how to collaboratively edit and publish them.
+In the following, an example of a charter collection called "[Pope Honorius III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example in no way claims to be a sensful charter book about this pope, but it exemplary explains how to generally collect charters in MOM-CA and how to collaboratively edit and publish them.
 
 ## Collecting Charters
 
+Charters can be collected in MOM-CA in three steps, by searching, bookmarking and dropping them.
+
 ### Search
 
+Go to the search page of MOM-CA and type "papst innocent iii" into the search field. Or use this short link:
+
 ### Bookmark
+
+### Drop
 
 ## Sharing Charters
 
