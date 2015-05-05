@@ -35,7 +35,7 @@ A list of several hundred charters is shown now.
 
 [Bild]
 
-Next, log into MOM-CA by clicking the "Login" link at the right top of the page. Enter your username and password into the login field.
+Next, log into MOM-CA by clicking the "Login" link at the right top of the page. Enter your email and password into the login field.
 
 [Bild]
 
@@ -77,7 +77,15 @@ Click on the menu button "Bookmarks" now. Use the crossing arrows to drag and dr
 
 ## Sharing Charters
 
-If you are the leader of a seminar, you might not want to.
+If you are the leader of a seminar, you might not want to edit these ten charters yourself but you want to share each of the charter with one of your students to collaboratively work for a specific collection. To do this, select a charter in the list of charters and click on button "Share". A dialog appears, where you can invite other MOM-CA users. For privacy reasons, there is no drop-down list shown providing the full list of MOM-CA users. You have to already know the email adress of the user you like to invite.
+
+Type in the email, for example honorius@gmail.com, and click on button "Invite".
+
+[Bild]
+
+The collection "Pope Honorius III" and the shared charter will appear under "Shared Collections" to be found on the bottom of the left menu.
+
+[Bild]
 
 ## Editing Charters
 
