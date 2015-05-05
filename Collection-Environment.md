@@ -77,16 +77,24 @@ Click on the menu button "Bookmarks" now. Use the crossing arrows to drag and dr
 
 ## Sharing Charters
 
-If you are the leader of a seminar, you might not want to edit these ten charters yourself but you want to share each of the charter with one of your students to collaboratively work for a specific collection. To do this, select a charter in the list of charters and click on button "Share". A dialog appears, where you can invite other MOM-CA users. For privacy reasons, there is no drop-down list shown providing the full list of MOM-CA users. You have to already know the email adress of the user you like to invite.
+Sharing charters with other users of MOM-CA is an optional feature. It is possible to create and edit a completely private charter collection, of course. If you do not like to.
+
+If you are the leader of a seminar, though, you might not want to edit the ten bookmarked and dragged charters yourself, but you want to share each of the charter with one of your students to collaboratively work for a specific collection. To do this, select a charter in the list of charters with the select-box and click on button "Share". A dialog appears, where you can invite other MOM-CA users. For privacy reasons, there is no drop-down list shown providing the full list of MOM-CA users. You have to already know the email adress of the user you like to invite.
 
 Type in the email, for example honorius@gmail.com, and click on button "Invite".
 
 [Bild]
 
-The collection "Pope Honorius III" and the shared charter will appear under "Shared Collections" for user honorius@gmail.com, which he will find at the bottom of the left menu.
+The collection "Pope Honorius III" and the shared charter will appear under "Shared Collections" for user honorius@gmail.com now. He will find the collection and the charter at the bottom of the left menu.
 
 [Bild]
 
 ## Editing Charters
 
+
+
 ## Publishing Collections
+
+Publish own versions of charter descriptions
+
+Integrate existing charter descriptions
