@@ -3,7 +3,7 @@
 _Jochen Graf (ENArC)_
 
 ### Overview
-The MOM-CA _Collection Environment_ is a Google Doc-like environment with two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents in a very differentiated way.
+The MOM-CA _Collection Environment_ is a Google Doc-like environment with two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents in a differentiated way.
 
 ### Usage
 The environment is used in two situations so far:
