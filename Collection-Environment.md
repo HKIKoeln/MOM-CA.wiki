@@ -25,7 +25,7 @@ In the following, an example of a charter collection called "[Pope Honorius III]
 
 ## Collecting Charters
 
-Charters can be collected in MOM-CA in three steps, by searching, bookmarking and dropping them.
+Charters can be collected in MOM-CA in three steps, by **searching**, **bookmarking** and **dropping** them.
 
 ### Search
 
