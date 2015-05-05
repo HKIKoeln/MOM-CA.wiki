@@ -83,7 +83,7 @@ Type in the email, for example honorius@gmail.com, and click on button "Invite".
 
 [Bild]
 
-The collection "Pope Honorius III" and the shared charter will appear under "Shared Collections" to be found on the bottom of the left menu.
+The collection "Pope Honorius III" and the shared charter will appear under "Shared Collections" for user honorius@gmail.com, which he will find at the bottom of the left menu.
 
 [Bild]
 
