@@ -2,16 +2,16 @@
 
 _Jochen Graf (ENArC)_
 
-The MOM-CA _Collection Environment_ is a Google Doc-like environment with two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents.
+The MOM-CA _Collection Environment_ is a Google Doc-like environment with two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents in a very differentiated way.
 
 The environment is used in two situations so far:
 
-+ users can create their private charter collections with charters they are especially interested in; for example, all charters of Bishop Reginbert, all illuminated charters or all serbian charters. Viewed in this way, the collection environment reproduces the tradition of charter books in the digital medium.
-+ it can be used in paleographic seminars. 
++ Users can create their private charter collections with charters they are especially interested in; for example, all charters of Bishop Reginbert, all illuminated charters or all serbian charters. Viewed in this way, the collection environment reproduces the tradition of charter books in the digital medium.
++ It can be used in paleographic seminars where, for example, a group of students and a seminar leader during a semester together work for a collection of charters with special paleographic characteristics. 
 
-The collection environment makes it possible to create, edit and publish digital-born charter books. The overall motivation behind the collection environment is, that there might be different. Charter descriptions thus do not only in the original context of archival fonds but also as domain-specific description.
+The collection environment makes it possible to create, edit and publish digital-born charter books. The overall motivation to develop a collection environment was, that there might be different, domain-specific charter. So far, there were only charter descriptions and appearing in the original context of archival fonds.
 
-In the following, an example of a charter collection called "Bishop Reginbert" is given. The example does in no way claim to be a sensful charter book about, but it exemplary explains how to generally collect charters, how to collaboratively edit them and publish them.
+In the following, an example of a charter collection called "[Bishop Reginbert](http://www.deutsche-biographie.de/pnd13901831X.html)" is given. The example in no way claims to be a sensful charter book about this bishop, but it exemplary explains how to generally collect charters and how to collaboratively edit and publish them.
 
 ## Collecting Charters
 
