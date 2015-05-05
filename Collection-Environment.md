@@ -53,17 +53,31 @@ Just as an example, we move to the 8th page of the charter list and we bookmark 
 
 ### Create Collection
 
-### Drop Charters
-
 Now, move to the collection environment by following the menu link "Collection" and by selecting the "Edit my collections" link.
 
 [Bild]
 
 Alternatively, you can use this quick link: http://monasterium.net/mom/my-collections-edit
 
-Arrived in the collection environment, select "Bookmarks" in the left menu. 
+Arrived in the collection environment, click on the "Create Collection" button on the left side.
+
+[Bild]
+
+A dialog appears, which will ask you for the name of the new collection. Type in "Pope Honorius III" and click on button "Create".
+
+[Bild]
+
+The new created collection now appears in the list of private collections shown on the left side.
+
+### Drop Charters
+
+Click on the menu button "Bookmarks" now. Use the crossing arrows to drag and drop the charters, which you have bookmarked in an earlier step, into the new created collection "Pope Honorius III".
+
+[Bild]
 
 ## Sharing Charters
+
+If you are the leader of a seminar, you might not want to.
 
 ## Editing Charters
 
