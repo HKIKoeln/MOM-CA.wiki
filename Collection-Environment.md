@@ -29,7 +29,7 @@ Charters can be collected in MOM-CA in three steps, by **searching**, **bookmark
 
 ### Search
 
-Go to the search page of MOM-CA and type "papst innocent iii" into the search field. Or use this short link:
+Go to the search page of MOM-CA and type "papst honorius iii" into the search field. Or use this short link: [http://monasterium.net/mom/search?q=%22papst+honorius+iii%22](http://monasterium.net/mom/search?q=%22papst+honorius+iii%22)
 
 ### Bookmark
 
