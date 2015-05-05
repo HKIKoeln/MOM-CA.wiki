@@ -95,6 +95,13 @@ The collection "Pope Honorius III" and the shared charter will appear under "Sha
 
 ## Publishing Collections
 
-### Own versions
+Up to here, all modifications on collections and charters happened in your private user space, which is invisible for the public and invisible for other users of MOM-CA, except the charters and collections shared with other users. Publishing is straighforward by clicking on button "Publish 'Pope Honorius III'". A dialog appears. Click on "Publish now". Depending on the size of the collection, the publish process may take some time.
 
-### Existing versions
+[Bild]
+
+Optionally it is possible to choose between your own version of a charter description and a existing version when publishing a collection. Use the respective buttons to switch between the versions.
+
+[Bild]
+
+This feature was integrated because it is not always necessary, from a user's point of view, to create a completely new description for each charter of a collection.
+
