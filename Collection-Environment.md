@@ -99,9 +99,9 @@ Up to here, all modifications on collections and charters happened in your priva
 
 [Bild]
 
-Optionally it is possible to choose between your own version of a charter description and a existing version when publishing a collection. Use the respective buttons to switch between the versions.
+Optionally it is possible to choose between your own version of a charter description and an existing version when publishing a collection. Use the respective buttons to switch between the versions.
 
 [Bild]
 
-This feature was integrated because it is not always necessary, from a user's point of view, to create a completely new description for each charter of a collection.
+This feature was integrated because it is not always necessary, from a user's point of view, to create a completely new description for each charter of a "private" collection. Sometimes it is simply enough to link the charter description provided by the archive.
 
