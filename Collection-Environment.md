@@ -113,6 +113,6 @@ Optionally it is possible to choose between your own version of a charter descri
 
 [Bild]
 
-This feature was integrated because it is not always necessary, from a user's point of view, to create a completely new description for each charter of a "private" collection. Sometimes it is simply enough to link the charter description provided by the archive. The charter view informs about the original archival context of a charter description in this case.
+This feature was integrated because it is not always necessary, from a user's point of view, to create a completely new description for each charter of a published "private" collection. Sometimes it is simply enough to link the charter description provided by the archive. The charter view informs about the original archival context of a charter description in this case, though.
 
 [Bild]
