@@ -5,9 +5,9 @@ _Jochen Graf (ENArC)_
 ### Overview
 The MOM-CA _Collection Environment_ is a Google Doc-like environment with two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents in a differentiated way.
 
-[Bild 1]
+[Bild]
 
-[Bild 2]
+[Bild]
 
 ### Usage
 The environment is used in two situations so far:
@@ -27,7 +27,7 @@ In the following, an example of a charter collection called "[Pope Honorius III]
 
 Charters can be collected in MOM-CA in three steps, by **searching**, **bookmarking** and **dropping** them.
 
-### Search
+### Search Charters
 
 Go to the search page of MOM-CA and type "papst honorius iii" into the search field. Or use this short link: [http://monasterium.net/mom/search?q=%22papst+honorius+iii%22](http://monasterium.net/mom/search?q=%22papst+honorius+iii%22).
 
@@ -35,7 +35,15 @@ A list of several hundred charters is shown now.
 
 [Bild]
 
-Next, log into MOM-CA by clicking the "Login" link. Enter your username and password there. The login page will redirect you to the same charter list as before, besides that there is a additional link "Add bookmark" shown now for each charter in the list.
+Next, log into MOM-CA by clicking the "Login" link at the right top of the page. Enter your username and password into the login field.
+
+[Bild]
+
+[Bild]
+
+### Bookmark Charters
+
+The login page will redirect you to the same charter list as before, besides that there is a additional link "Add bookmark" shown now for each charter in the list.
 
 [Bild]
 
@@ -43,9 +51,17 @@ Just as an example, we move to the 8th page of the charter list and we bookmark 
 
 [Bild]
 
-### Bookmark
+### Create Collection
 
-### Drop
+### Drop Charters
+
+Now, move to the collection environment by following the menu link "Collection" and by selecting the "Edit my collections" link.
+
+[Bild]
+
+Alternatively, you can use this quick link: http://monasterium.net/mom/my-collections-edit
+
+Arrived in the collection environment, select "Bookmarks" in the left menu. 
 
 ## Sharing Charters
 
