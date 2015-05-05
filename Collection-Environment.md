@@ -2,15 +2,19 @@
 
 _Jochen Graf (ENArC)_
 
+## Overview
 The MOM-CA _Collection Environment_ is a Google Doc-like environment with two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents in a very differentiated way.
 
+## Usage
 The environment is used in two situations so far:
 
 + **Private Research**. Users can create their private charter collections with charters they are especially interested in; for example, all [illuminated charters](http://monasterium.net/mom/IlluminierteUrkunden/collection) available in MOM-CA or all [serbian charters](http://monasterium.net/mom/RSChartersHun/collection) in hungarian archives. Viewed in this way, the collection environment reproduces the tradition of charter books in the digital medium.
 + **Seminars**. It can be used in seminars where, for example, a group of students and a seminar leader during a semester together work for a collection of charters with special paleographic characteristics. 
 
+## Motivation
 The collection environment makes it possible to create, edit and publish digital-born charter books. The overall motivation to develop such a collection environment was, that there might be different, domain-specific views on one charter. A codicologist, a mediaevalist, an archivist or an art-historian may all have different interpretative views on one and the same charter. So far, there were mainly archival charter descriptions available in MOM-CA, that appeared in the original context of their archival fonds. With thematic context.
 
+## Example
 In the following, an example of a charter collection called "[Bishop Reginbert](http://www.deutsche-biographie.de/pnd13901831X.html)" is given. The example in no way claims to be a sensful charter book about this bishop, but it exemplary explains how to generally collect charters with MOM-CA and how to collaboratively edit and publish them.
 
 ## Collecting Charters
