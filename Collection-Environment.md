@@ -95,6 +95,6 @@ The collection "Pope Honorius III" and the shared charter will appear under "Sha
 
 ## Publishing Collections
 
-Publish own versions of charter descriptions
+### Publish own versions of charter descriptions
 
-Integrate existing charter descriptions
+### Integrate existing charter descriptions
