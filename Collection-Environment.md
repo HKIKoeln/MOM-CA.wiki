@@ -71,7 +71,7 @@ The new created collection now appears in the list of private collections shown 
 
 ### Drop Charters
 
-Click on the menu button "Bookmarks" now. Use the crossing arrows to drag and drop the charters, which you have bookmarked in an earlier step, into the new created collection "Pope Honorius III".
+Click on the menu button "Bookmarks". Use the crossing arrows to drag and drop the charters, which you have bookmarked in an earlier step, into the new created collection "Pope Honorius III".
 
 [Bild]
 
