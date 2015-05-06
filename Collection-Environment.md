@@ -13,10 +13,15 @@ The MOM-CA _Collection Environment_ is a Google Doc-like environment providing t
 The environment is used in two situations so far:
 
 + **Private Research**. Users can create their private charter collections with charters they are especially interested in; for example, all [illuminated charters](http://monasterium.net/mom/IlluminierteUrkunden/collection) available in MOM-CA or all [serbian charters](http://monasterium.net/mom/RSChartersHun/collection) in hungarian archives. Viewed in this way, the collection environment reproduces the tradition of charter books in the digital medium.
-+ **Seminars**. It can be used in seminars where, for example, a group of students and a seminar leader during a semester together work for a collection of charters with special paleographic characteristics. 
++ **Seminars**. It can be used in seminars where, for example, a group of students and a seminar leader during a semester together work for a collection of charters with special paleographic characteristics.
+
+Besides the concrete usage one can say that the collection environment makes it possible to create, edit and publish **digital-born charter books**. 
 
 ### Motivation
-The collection environment makes it possible to create, edit and publish digital-born charter books. The overall motivation to develop such a collection environment was, that there might be different, domain-specific views on one charter. A codicologist, a mediaevalist, an archivist or an art-historian may all have different interpretative views on one and the same charter. So far, there were mainly archival charter descriptions available in MOM-CA that appeared in the original context of their archival fonds. With the integration of a collection envrionment, different interpretative descriptions of one and the same charter may exist parallely in MOM-CA. Those charters can be organized in their own thematic context, that is, in collections.
+
+The motivation behind the development of a collection environment is the interdisciplinary nature of the resource "charter". A codicologist, a mediaevalist, an archivist or an art-historian may all have different domain-specific views on one and the same charter. Unlike in Wikipedia, where all useres collaboratively work on one evolving version for article, that there may exist completely different descriptions. In the collaborative MOM-CA platform there exist not only different _versions_ of one charter document but also different _interpretations_.
+
+So far, there were mainly archival charter descriptions available in MOM-CA that appeared in the original context of their archival fonds. With the integration of the collection envrionment, different interpretative descriptions of one and the same charter can exist parallely in MOM-CA. Each charter can appear Those interpretations appears be organized in their own thematic context.
 
 [Bild]
 
