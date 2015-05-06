@@ -19,11 +19,11 @@ Besides the concrete usage one can say that the collection environment makes it 
 
 ### Motivation
 
-The motivation behind the development of a collection environment is the interdisciplinary nature of the resource "charter". A codicologist, a mediaevalist, an archivist or an art-historian may all have different domain-specific views on one and the same charter. Unlike in Wikipedia, where all useres collaboratively work on one permanentely evolving version of an article, there may exist completely different descriptions of one charter in MOM-CA. In MOM-CA there exist not only different _versions_ of a charter document but also different _interpretations_.
-
-With the integration of the collection envrionment, different interpretative descriptions of one and the same charter can exist parallely in MOM-CA. Each charter in any case appears in its original context, its archival fond. Above that each charter can appear in one ore more thematic collections.
+The motivation behind the development of a collection environment is the interdisciplinary nature of the resource "charter". A codicologist, a mediaevalist, an archivist or an art-historian may all have different domain-specific views on one and the same charter. Unlike in Wikipedia, where all useres collaboratively work on one permanentely evolving version of an article, there may exist completely different descriptions of one charter in MOM-CA. In MOM-CA there exist not only different _versions_ of a charter description but also different _interpretations_.
 
 [Bild]
+
+With the integration of the collection envrionment, different interpretative descriptions of one and the same charter can exist parallely in MOM-CA. Each charter in any case appears in its original context, its archival fond. Above that each charter can appear in one ore more thematic collections.
 
 ### Example
 In the following, an example of a charter collection called "[Pope Honorius III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example exemplary explains how to generally collect charters in the public space of the Monasterium Collaborative Archive (MOM-CA), how to (collaboratively) edit them in the private space of a user and how to finally publish them as a collection. The _Pope Honorius III_ collection in no way claims to be a sensful charter book about this pope, of course. It is just used to illustrate the collection environment features.
