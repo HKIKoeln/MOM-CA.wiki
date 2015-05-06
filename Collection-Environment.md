@@ -19,7 +19,7 @@ Besides the concrete usage one can say that the collection environment makes it 
 
 ### Motivation
 
-The motivation behind the development of a collection environment is the interdisciplinary nature of the resource "charter". A codicologist, a mediaevalist, an archivist or an art-historian may all have different domain-specific views on one and the same charter. Unlike in Wikipedia, where all useres collaboratively work on one permanentely evolving version of an article, there may exist completely different descriptions of one charter in MOM-CA. In MOM-CA there exist not only different _versions_ of a charter description but also different _interpretations_.
+The motivation behind the development of a collection environment is the interdisciplinary nature of the resource "charter". A codicologist, a mediaevalist, an archivist or an art-historian may all have different domain-specific views on one and the same charter. Unlike in Wikipedia, where all useres collaboratively work on one permanentely evolving version of an article, there may exist completely different descriptions of one charter in MOM-CA. One can say that in MOM-CA there exist not only different evolving _versions_ of a charter description but also different _interpretations_.
 
 [Bild]
 
