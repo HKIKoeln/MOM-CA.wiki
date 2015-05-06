@@ -21,7 +21,7 @@ The collection environment makes it possible to create, edit and publish digital
 [Bild]
 
 ### Example
-In the following, an example of a charter collection called "[Pope Honorius III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example exemplary explains how to generally collect charters in the public space of the Monasterium Collaborative Archive (MOM-CA), how to (collaboratively) edit them in the private space of a user and how to publish them as a collection. The _Pope Honorius III_ collection in no way claims to be a sensful charter book about this pope, of course. It is just used to illustrate the collection environment features.
+In the following, an example of a charter collection called "[Pope Honorius III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example exemplary explains how to generally collect charters in the public space of the Monasterium Collaborative Archive (MOM-CA), how to (collaboratively) edit them in the private space of a user and how to finally publish them as a collection. The _Pope Honorius III_ collection in no way claims to be a sensful charter book about this pope, of course. It is just used to illustrate the collection environment features.
 
 ## Collecting Charters
 
