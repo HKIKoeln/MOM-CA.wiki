@@ -84,7 +84,7 @@ Click on the menu button "Bookmarks". Use the crossing arrows to drag and drop t
 
 Sharing charters with other users of MOM-CA is an optional feature, which is especially useful in a seminar situation.
 
-If you are the leader of a seminar, you might want to collect a number of charters with regard to some. You then do not want to edit these bookmarked and dragged charters yourself, but you want to share each of the charter with one of your students to collaboratively work for a specific collection.
+If you are the leader of a seminar, you might want to collect a number of charters with regard to some palaeographic characteristics, for example. You then do not want to edit these bookmarked and dragged charters yourself, but you want to share each of the charter with one of your students to collaboratively work for a specific collection.
 
 To share a charter document, select a charter in the list of charters with the select-box and click on button "Share".
 
