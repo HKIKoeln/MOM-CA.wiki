@@ -3,7 +3,7 @@
 _Jochen Graf (ENArC)_
 
 ### Overview
-The MOM-CA _Collection Environment_ is a Google Doc-like environment with two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents in a differentiated way.
+The MOM-CA _Collection Environment_ is a Google Doc-like environment providing two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents. Unlike in the Google Doc environment, the editor does not only support rich text authoring but XML WYSIWYM authoring based on a domain-specific XML Schema.
 
 [Bild]
 
@@ -21,7 +21,7 @@ The collection environment makes it possible to create, edit and publish digital
 [Bild]
 
 ### Example
-In the following, an example of a charter collection called "[Pope Honorius III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example in no way claims to be a sensful charter book about this pope, but it exemplary explains how to generally collect charters in MOM-CA and how to collaboratively edit and publish them.
+In the following, an example of a charter collection called "[Pope Honorius III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example exemplary explains how to generally collect charters in the public space of the Monasterium Collaborative Archive (MOM-CA), how to (collaboratively) edit them in the private space of a user and how to publish them as a collection. The _Pope Honorius III_ collection in no way claims to be a sensful charter book about this pope, of course. It is just used to illustrate the collection environment features.
 
 ## Collecting Charters
 
