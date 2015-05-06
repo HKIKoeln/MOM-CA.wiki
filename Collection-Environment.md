@@ -26,7 +26,7 @@ The motivation behind the development of a collection environment is the interdi
 With the integration of the collection envrionment, different interpretative descriptions of one and the same charter can exist parallely in MOM-CA. Each charter in any case appears in its original context, its archival fond. Above that, each charter can appear in one ore more thematic collections.
 
 ### Example
-In the following, an example of a charter collection called "[Pope Honorius III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example exemplary explains how to generally collect charters in the public space of the Monasterium Collaborative Archive (MOM-CA), how to (collaboratively) edit them in the private space of a user and how to finally publish them as a collection. The _Pope Honorius III_ collection in no way claims to be a sensful charter book about this pope, of course. It is just used to illustrate the collection environment features.
+In the following, an example of a charter collection called "[Pope Honorius III](http://www.geschichtsquellen.de/repPers_118553437.html)" is given. The example shall explain how to generally collect charters in the public space of the Monasterium Collaborative Archive (MOM-CA), how to (collaboratively) edit them in the private space of a user and how to finally publish them as a collection. The _Pope Honorius III_ collection in no way claims to be a sensful charter book about this pope, of course. It is just used to illustrate the collection environment features.
 
 ## Collecting Charters
 
