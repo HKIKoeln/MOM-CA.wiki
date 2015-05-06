@@ -82,15 +82,19 @@ Click on the menu button "Bookmarks". Use the crossing arrows to drag and drop t
 
 ## Sharing Charters
 
-Sharing charters with other users of MOM-CA is an optional feature. It is possible to create and edit a completely private charter collection, of course. If you do not like to.
+Sharing charters with other users of MOM-CA is an optional feature, which is especially useful in a seminar situation.
 
-If you are the leader of a seminar, though, you might not want to edit the ten bookmarked and dragged charters yourself, but you want to share each of the charter with one of your students to collaboratively work for a specific collection. To do this, select a charter in the list of charters with the select-box and click on button "Share". A dialog appears, where you can invite other MOM-CA users. For privacy reasons, there is no drop-down list shown providing the full list of MOM-CA users. You have to already know the email adress of the user you like to invite.
+If you are the leader of a seminar, you might want to collect a number of charters with regard to some. You then do not want to edit these bookmarked and dragged charters yourself, but you want to share each of the charter with one of your students to collaboratively work for a specific collection.
 
-Type in the email, for example honorius@gmail.com, and click on button "Invite".
+To share a charter document, select a charter in the list of charters with the select-box and click on button "Share".
 
 [Bild]
 
-The collection "Pope Honorius III" and the shared charter will appear under "Shared Collections" for user honorius@gmail.com now. He will find the collection and the charter at the bottom of the left menu.
+A dialog appears, where you can invite other MOM-CA users. For privacy reasons, there is no drop-down list shown providing the full list of MOM-CA users. You have to already know the email adress of the user you like to invite. Type in the email, for example honorius@gmail.com, and click on button "Invite". Only registered users are accepted.
+
+[Bild]
+
+The collection "Pope Honorius III" and the shared charter will now appear under "Shared Collections" for user honorius@gmail.com. He will find the collection and the charter at the bottom of the left menu.
 
 [Bild]
 
