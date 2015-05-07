@@ -44,17 +44,17 @@ A list of several hundred charters is shown now.
 
 Next, log into MOM-CA by clicking the "Login" link at the right top of the page. Enter your email and password into the login field.
 
-![Login](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-collect1.png)
+![Login](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-collect2.png)
 
 ### Bookmark Charters
 
 The login page will redirect you to the same charter list as before, besides that there is a additional link "Add bookmark" shown now for each charter in the list.
 
-[Bild]
+![Bookmark Link](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-collect3.png)
 
 Just as an example, we move to the 8th page of the charter list and we bookmark the first 10 charters.
 
-[Bild]
+![Bookmark](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-collect4.png)
 
 ### Create Collection
 
