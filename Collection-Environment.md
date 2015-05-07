@@ -44,7 +44,7 @@ A list of several hundred charters is shown now.
 
 Next, log into MOM-CA by clicking the "Login" link at the right top of the page. Enter your email and password into the login field.
 
-[Bild]
+![Login](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-collect1.png)
 
 ### Bookmark Charters
 
