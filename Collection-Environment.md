@@ -12,7 +12,7 @@ The MOM-CA _Collection Environment_ is a Google Doc-like environment providing t
 ### Usage
 The environment is used in two situations so far:
 
-+ **Private Research**. Users can create their private charter collections with charters they are especially interested in; for example, all [illuminated charters](http://monasterium.net/mom/IlluminierteUrkunden/collection) available in MOM-CA or all [serbian charters](http://monasterium.net/mom/RSChartersHun/collection) in hungarian archives. Viewed in this way, the collection environment reproduces the tradition of [cartularies](http://en.wikipedia.org/wiki/Cartulary) in the digital medium.
++ **Private Research**. Users can create their private charter collections with charters they are especially interested in; for example, all [illuminated charters](http://monasterium.net/mom/IlluminierteUrkunden/collection) available in MOM-CA or all [serbian charters in hungarian archives](http://monasterium.net/mom/RSChartersHun/collection). Viewed in this way, the collection environment reproduces the tradition of [cartularies](http://en.wikipedia.org/wiki/Cartulary) in the digital medium.
 + **Seminars**. It can be used in seminars where, for example, a group of students and a seminar leader during a semester together work for a collection of charters with special paleographic characteristics.
 
 Besides the concrete usage one can say that the collection environment makes it possible to create, edit and publish **digital-born cartularies**. 
