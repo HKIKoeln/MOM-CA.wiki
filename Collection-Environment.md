@@ -25,8 +25,6 @@ Besides the concrete usage one can say that the collection environment makes it 
 
 The motivation behind the development of a collection environment is the interdisciplinary nature of the resource "charter". A codicologist, a mediaevalist, an archivist or an art-historian may all have different domain-specific views on one and the same charter. Unlike in Wikipedia, where all useres collaboratively work on one permanentely evolving version of an article, there may exist completely different descriptions of one charter in MOM-CA. One can say that in MOM-CA there exist not only different evolving _versions_ of a charter description but also different _interpretations_.
 
-[Bild]
-
 With the integration of the collection envrionment, different interpretative descriptions of one and the same charter can exist parallely in MOM-CA. Each charter in any case appears in its original context, its archival fond. Above that, each charter can appear in one ore more thematic collections.
 
 ### Example
@@ -42,11 +40,9 @@ Go to the search page of MOM-CA and type "papst honorius iii" into the search fi
 
 A list of several hundred charters is shown now.
 
-[Bild]
+![Search Result](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-collect1.png)
 
 Next, log into MOM-CA by clicking the "Login" link at the right top of the page. Enter your email and password into the login field.
-
-[Bild]
 
 [Bild]
 
