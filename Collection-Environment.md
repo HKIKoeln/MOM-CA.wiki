@@ -5,9 +5,13 @@ _Jochen Graf (ENArC)_
 ### Overview
 The MOM-CA _Collection Environment_ is a Google Doc-like environment providing two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents. Unlike in the Google Doc environment, the editor does not only support rich text authoring but XML WYSIWYM authoring based on a domain-specific XML Schema.
 
+#### Collection Environment Widget 1: File System
+
 ![Collection Environment Widget 1: File System](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-overview1.png)
 
-![Collection Environment Widget 1: Editor](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-overview1.png)
+#### Collection Environment Widget 2: Editor
+
+![Collection Environment Widget 2: Editor](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-overview2.png)
 
 ### Usage
 The environment is used in two situations so far:
