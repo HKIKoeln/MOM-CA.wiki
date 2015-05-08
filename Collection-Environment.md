@@ -102,17 +102,35 @@ The collection _Pope Honorius III_ and the shared charter will now appear under 
 
 ## Editing Charters
 
-### Dynamic Layout
+The heart of the Monasterium Collaborative Archive MOM-CA is an editing tool called EditMOM, which consists of a pan-zoom image viewer, a textual XML WYSIWYM editor including Schema-driven inline-markup authoring and live validation. All components are embedded in dynamic, resizable layout areas.
 
 ### Pan-Zoom Image Viewer
 
-### Tabs
+The top area of the e
+
+### Textual Edition
+
+The textual editing area on the bottom left provides five areas, which are represented by the following tabs:
+
+* **Regestum** (abstract, place of issuing, date of issuing)
+* Transcription
+* Data source (source of the transcription)
+* Original (archival data, textual tradition, material, measurements, condition, seal data, notations)
+* Copies (further text witnesses)
+* Comments (bibliographical references, diplomatic and other comments)
+* Annex (index of persons, places or subjects)
+
+By activating one of the tabs, a form appears to enter data.
 
 ### Inline Markup
 
 ### Attributes
 
 ### Validation
+
+### Dynamic Layout
+
+The editor layout as a whole is divided into resizable zones. Use the available markers to resize the zones.
 
 ## Publishing Collections
 
