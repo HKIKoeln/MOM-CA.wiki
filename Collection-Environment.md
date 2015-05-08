@@ -52,7 +52,7 @@ The login page will redirect you to the same charter list as before, besides tha
 
 ![Bookmark Link](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-collect3.png)
 
-Just as an example, we move to the 8th page of the charter list and we bookmark the first 10 charters.
+Just as an example, we move to the 8th page of the charter list and we bookmark the first four charters.
 
 ![Bookmark](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-collect4.png)
 
