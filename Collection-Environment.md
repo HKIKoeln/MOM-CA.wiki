@@ -70,6 +70,8 @@ Arrived in the collection environment, click on the `Create Collection` button o
 
 The new created collection now appears in the list of private collections shown on the left side.
 
+![New collection](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-create3.png)
+
 ### Drop Charters
 
 Click on the menu button "Bookmarks". Use the crossing arrows to drag and drop the charters, which you have bookmarked in an earlier step, into the new created collection "Pope Honorius III".
