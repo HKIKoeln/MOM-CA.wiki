@@ -102,11 +102,15 @@ The collection _Pope Honorius III_ and the shared charter will now appear under 
 
 ## Editing Charters
 
-The heart of the collection environment is an editing application called EditMOM, which consists of a pan-zoom image viewer, a textual XML WYSIWYM editor including Schema-driven inline-markup authoring and live validation. All components are embedded in a dynamic, resizable layout.
+The heart of the collection environment is an editing application called EditMOM, which consists of a pan-zoom image viewer, a textual XML WYSIWYM editor including Schema-driven inline-markup authoring and live validation. All components are embedded in a dynamic, resizable layout. Use the available markers to resize the layout areas.
+
+[Bild]
 
 ### Pan-Zoom Image Viewer
 
 The top area provides a viewer for the free mouse-based panning and zooming of images. Navigation buttons on the right are provided to switch between the recto and the verso of a charter.
+
+[Bild]
 
 ### Textual Edition
 
@@ -126,27 +130,26 @@ By activating one of the tabs, a form appears to enter data.
 
 ### Indexing with Inline Markup
 
-Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup. The markup behind the editing application is hidden from the user, though, respectively, the markup elements are just indicated by some small brackets. Moving the cursor to such a bracket shows the name of the markup tag.
+Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup. The markup behind the editing application is hidden from the user, though. The markup elements are just indicated by some small brackets. Moving the cursor near to such a bracket shows the name of the markup tag in the middle of the editor.
 
-Semantic markup tags in addition.
+When the cursor is near a markup , in addition, insertion, deletion and editon of markup attribtes gets possible. Use the bottom-right area to insert new attributes with drag and drop, the trash icon to delete them and the input fields to edit the attribute's values.
 
-Authoring of XML documents is risk-free with the EditMOM application, since the user needs not take care of XML syntax errors. 
+[Bild]
+
+Authoring of XML documents is risk-free with the EditMOM application since the user needs not take care of XML syntax errors. 
 
 The indexing follows the code of practice of conventional text processing programs and is menu based. In the middle of the editor there are captions that can be activated through a dropdown menu. The indexing can be made by first marking a specific text passage with the mouse or the keyboard and by further selecting the respective element from the dropdown menu.
 
 The indexing elements are organized in three sections:
 
+* Formulary (for transcriptions only)
 * Functional/textual indexing (issuer, measurements, name of places etc.)
 * Indexing of features of the original (line break, change of writer, damages etc.)
 * Diplomatic indexing (parts of the form like arenga, narration, dispositio etc.)
 
-There are various possibilities of indexing available depending on the respective form field, which is currently edited (abstract, transcription, person index, etc.). The are Schema driven.
+There are various possibilities of indexing available depending on the respective form field, which is currently edited (abstract, transcription, person index, etc.). The respective indexing elements are Schema-driven, which means, . Again, XML authoring is thus risk-free, since the user does not have to know about. The editor also is robust against temporarily invalidity of an XML document. For example, if one adds a date element, the Schema expects. The user is informed about such invalidities on the right side and the user has time to correct by inserting the attributes with .
 
 You can find a more detailed description on the functionalities of the tabs and menu items here: MyArchive>Documentation>EditMOM
-
-### Dynamic Layout
-
-The editor layout as a whole is divided into resizable areas. Use the available markers to resize the areas.
 
 ## Publishing Collections
 
