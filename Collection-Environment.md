@@ -92,11 +92,11 @@ If you are the leader of a seminar, you might want to collect a number of charte
 
 To share a charter document, select a charter in the list of charters with the select-box and click on button `Share`.
 
-![Select charter](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-select1.png)
+![Select charter](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-share1.png)
 
 A dialog appears, where you can invite other MOM-CA users. For privacy reasons, there is no drop-down list shown providing the full list of MOM-CA users. You have to already know the email adress of the user you like to invite. Type in the email, for example honorius@gmail.com, and click on button `Invite`. Only registered users are accepted.
 
-![Invite user](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-select2.png)
+![Invite user](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-share2.png)
 
 The collection _Pope Honorius III_ and the shared charter will now appear under `Shared Collections` for user honorius@gmail.com. He will find the collection and the charter at the bottom of the left menu.
 
