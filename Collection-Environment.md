@@ -124,7 +124,7 @@ By activating one of the tabs, a form appears to enter data.
 
 [Bild]
 
-### Inline Markup
+### Indexing with Inline Markup
 
 Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup. The markup behind the editing application is hidden from the user, though, respectively, the markup elements are just indicated by some small brackets. Moving the cursor to such a bracket shows the name of the markup tag.
 
