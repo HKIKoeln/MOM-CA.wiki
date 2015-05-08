@@ -3,7 +3,7 @@
 _Jochen Graf (ENArC)_
 
 ### Overview
-The MOM-CA _Collection Environment_ is a Google Doc-like environment providing two widgets mainly: (1) a widget to collect charter documents like in a file system and (2) a widget to edit single charter documents. Unlike in the Google Doc environment, the editor does not only support rich text authoring but XML WYSIWYM authoring based on a domain-specific XML Schema.
+The MOM-CA _Collection Environment_ is a Google Doc-like environment providing two widgets mainly: (1) a widget to collect charter documents in a structured way like in a file system and (2) a widget to edit single charter documents. Unlike in the Google Doc environment, the MOM-CA specific editor "EditMOM" does not only support rich text authoring but XML WYSIWYM authoring based on a domain-specific XML Schema, the [Charters Encoding Initiative (CEI)](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/cei/xsd/cei.xsd).
 
 #### Collection Environment Widget 1: File System
 
