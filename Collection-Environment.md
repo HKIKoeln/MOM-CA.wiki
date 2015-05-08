@@ -74,9 +74,15 @@ The new created collection now appears in the list of private collections shown 
 
 ### Drop Charters
 
-Click on the menu button "Bookmarks". Use the crossing arrows to drag and drop the charters, which you have bookmarked in an earlier step, into the new created collection "Pope Honorius III".
+Click on the menu button `Bookmarks` and use the crossing arrows to drag and drop the charters, which you have bookmarked in an earlier step, into the new created collection _Pope Honorius III_.
 
-[Bild]
+![Drop charter](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-drop1.png)
+
+All four charters are available now in collection _Pope Honorius III_. The right column `Related charter` recalls the original archival context of the charter, for example "AT-HHStA | SbgE | AUR_1225_VIII_08", which is a combination of a archives short name, the short name of an archival fond and the charter signature.
+
+Besides linking existing charters from archival fonds of MOM-CA into a collection, it is also possible to start completely new charters. Use the button `Create Charter` to integrate a new charter into the collection.
+
+![Create new charter](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-drop2.png)
 
 ## Sharing Charters
 
