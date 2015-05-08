@@ -90,17 +90,15 @@ Sharing charters with other users of MOM-CA is an optional feature, which is esp
 
 If you are the leader of a seminar, you might want to collect a number of charters with regard to some palaeographic characteristics, for example. You then do not want to edit these bookmarked and dragged charters yourself, but you want to share each of the charter with one of your students to collaboratively work for a specific collection.
 
-To share a charter document, select a charter in the list of charters with the select-box and click on button "Share".
+To share a charter document, select a charter in the list of charters with the select-box and click on button `Share`.
 
-[Bild]
+![Select charter](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-select1.png)
 
-A dialog appears, where you can invite other MOM-CA users. For privacy reasons, there is no drop-down list shown providing the full list of MOM-CA users. You have to already know the email adress of the user you like to invite. Type in the email, for example honorius@gmail.com, and click on button "Invite". Only registered users are accepted.
+A dialog appears, where you can invite other MOM-CA users. For privacy reasons, there is no drop-down list shown providing the full list of MOM-CA users. You have to already know the email adress of the user you like to invite. Type in the email, for example honorius@gmail.com, and click on button `Invite`. Only registered users are accepted.
 
-[Bild]
+![Invite user](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-select2.png)
 
-The collection "Pope Honorius III" and the shared charter will now appear under "Shared Collections" for user honorius@gmail.com. He will find the collection and the charter at the bottom of the left menu.
-
-[Bild]
+The collection _Pope Honorius III_ and the shared charter will now appear under `Shared Collections` for user honorius@gmail.com. He will find the collection and the charter at the bottom of the left menu.
 
 ## Editing Charters
 
