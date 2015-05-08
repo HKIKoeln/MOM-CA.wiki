@@ -106,11 +106,11 @@ The heart of the collection environment is an editing application called EditMOM
 
 ### Pan-Zoom Image Viewer
 
-The top area provides a viewer for the free mouse-based panning and zooming of images. Use the navigation on the right to switch between the recto and verso of a charter.
+The top area provides a viewer for the free mouse-based panning and zooming of images. Navigation buttons on the right are provided to switch between the recto and the verso of a charter.
 
 ### Textual Edition
 
-The textual editing on the bottom left provides five areas, which are represented by the following tabs:
+The textual editing area on the bottom left is organized in five sections, which are represented by the following tabs:
 
 * **Abstract** (abstract, place of issuing, date of issuing)
 * **Transcription**
@@ -118,19 +118,35 @@ The textual editing on the bottom left provides five areas, which are represente
 * **Original** (archival data, textual tradition, material, measurements, condition, seal data, notations)
 * **Copies** (further text witnesses)
 * **Commentary** (bibliographical references, diplomatic and other comments)
-* **Appendix** (index of persons, places or subjects)
+* **Appendix** (index of persons, places or objects)
 
 By activating one of the tabs, a form appears to enter data.
 
+[Bild]
+
 ### Inline Markup
 
-### Attributes
+Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup. The markup behind the editing application is hidden from the user, though, respectively, the markup elements are just indicated by some small brackets. Moving the cursor to such a bracket shows the name of the markup tag.
 
-### Validation
+Semantic markup tags in addition.
+
+Authoring of XML documents is risk-free with the EditMOM application, since the user needs not take care of XML syntax errors. 
+
+The indexing follows the code of practice of conventional text processing programs and is menu based. In the middle of the editor there are captions that can be activated through a dropdown menu. The indexing can be made by first marking a specific text passage with the mouse or the keyboard and by further selecting the respective element from the dropdown menu.
+
+The indexing elements are organized in three sections:
+
+* Functional/textual indexing (issuer, measurements, name of places etc.)
+* Indexing of features of the original (line break, change of writer, damages etc.)
+* Diplomatic indexing (parts of the form like arenga, narration, dispositio etc.)
+
+There are various possibilities of indexing available depending on the respective form field, which is currently edited (abstract, transcription, person index, etc.). The are Schema driven.
+
+You can find a more detailed description on the functionalities of the tabs and menu items here: MyArchive>Documentation>EditMOM
 
 ### Dynamic Layout
 
-The editor layout as a whole is divided into resizable zones. Use the available markers to resize the zones.
+The editor layout as a whole is divided into resizable areas. Use the available markers to resize the areas.
 
 ## Publishing Collections
 
