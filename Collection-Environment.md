@@ -140,16 +140,18 @@ Authoring of XML documents is risk-free with the EditMOM application since the u
 
 The indexing follows the code of practice of conventional text processing programs and is menu based. In the middle of the editor there are captions that can be activated through a dropdown menu. The indexing can be made by first marking a specific text passage with the mouse or the keyboard and by further selecting the respective element from the dropdown menu.
 
-The indexing elements are organized in three sections:
+The markup tags are organized in several sections:
 
 * Formulary (for transcriptions only)
 * Functional/textual indexing (issuer, measurements, name of places etc.)
 * Indexing of features of the original (line break, change of writer, damages etc.)
 * Diplomatic indexing (parts of the form like arenga, narration, dispositio etc.)
 
-There are various possibilities of indexing available depending on the respective form field, which is currently edited (abstract, transcription, person index, etc.). The respective indexing elements are Schema-driven, which means, . Again, XML authoring is thus risk-free, since the user does not have to know about. The editor also is robust against temporarily invalidity of an XML document. For example, if one adds a date element, the Schema expects. The user is informed about such invalidities on the right side and the user has time to correct by inserting the attributes with .
+There are various markup possibilities available depending on the respective form field, which is currently edited (abstract, transcription, person index, etc.). The respective markup is Schema-driven, which means, the editor application only suggests markup tags that are allowed at a specific cursor position.
 
-You can find a more detailed description on the functionalities of the tabs and menu items here: MyArchive>Documentation>EditMOM
+Again, XML authoring is thus risk-free, since the user does not have to know about Schema details when authoring. The editor also is robust against temporary invalidity. For example, if one adds a `date` tag into an abstract field, the Schema expects an attribute `from` and an attribute `to` for this `date` element. The user is informed about such invalidities on the right side of the editor and the user has time to correct the markup by inserting the two attributes with according values. The editor informs the user with a green colored tab caption on the right side as soon as the document is valid again.
+
+A detailed, multi-lingual description of the indexing possiblities of EditMOM is available following this link: [http://monasterium.net/mom/editmom-documentation](http://monasterium.net/mom/editmom-documentation).
 
 ## Publishing Collections
 
