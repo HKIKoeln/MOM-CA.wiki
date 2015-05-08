@@ -120,10 +120,8 @@ Up to here, all modifications on collections and charters happened in the privat
 
 Click on `Publish now` to publish the collection. Depending on the size of the collection, the publish process may take some time. The collection now appears in the public space of MOM-CA which you can reach following the link in the breadcrumb.
 
-![Invite user](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-publish1.png)
-
 Optionally it is possible to choose between your own version of a charter description and an existing version when publishing a collection. Use the respective buttons to switch between the versions.
 
-![Choose charter description](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-publish2.png)
+![Choose charter description](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-publish1.png)
 
 This feature was integrated because it is not always necessary, from a user's point of view, to create a completely new description for each charter of a thematic collection. Sometimes it is simply enough to link the charter description provided by the archive.
