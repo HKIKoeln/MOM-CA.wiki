@@ -102,23 +102,23 @@ The collection _Pope Honorius III_ and the shared charter will now appear under 
 
 ## Editing Charters
 
-The heart of the Monasterium Collaborative Archive MOM-CA is an editing tool called EditMOM, which consists of a pan-zoom image viewer, a textual XML WYSIWYM editor including Schema-driven inline-markup authoring and live validation. All components are embedded in dynamic, resizable layout areas.
+The heart of the collection environment is an editing application called EditMOM, which consists of a pan-zoom image viewer, a textual XML WYSIWYM editor including Schema-driven inline-markup authoring and live validation. All components are embedded in a dynamic, resizable layout.
 
 ### Pan-Zoom Image Viewer
 
-The top area of the e
+The top area provides a viewer for the free mouse-based panning and zooming of images. Use the navigation on the right to switch between the recto and verso of a charter.
 
 ### Textual Edition
 
-The textual editing area on the bottom left provides five areas, which are represented by the following tabs:
+The textual editing on the bottom left provides five areas, which are represented by the following tabs:
 
-* **Regestum** (abstract, place of issuing, date of issuing)
-* Transcription
-* Data source (source of the transcription)
-* Original (archival data, textual tradition, material, measurements, condition, seal data, notations)
-* Copies (further text witnesses)
-* Comments (bibliographical references, diplomatic and other comments)
-* Annex (index of persons, places or subjects)
+* **Abstract** (abstract, place of issuing, date of issuing)
+* **Transcription**
+* **Source** (source of the abstract and transcription)
+* **Original** (archival data, textual tradition, material, measurements, condition, seal data, notations)
+* **Copies** (further text witnesses)
+* **Commentary** (bibliographical references, diplomatic and other comments)
+* **Appendix** (index of persons, places or subjects)
 
 By activating one of the tabs, a form appears to enter data.
 
