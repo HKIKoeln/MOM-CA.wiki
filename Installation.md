@@ -57,8 +57,7 @@ Move into the created directory _mom.XRX_. Here you can find a configuration fil
   <!-- ########## OS Settings ########## -->
   <os>
     <windows>
-      <arch>64</arch>
-      <!--arch>32</arch-->
+      <bitness>64</bitness>
       <serviceName>mom.XRX-1</serviceName>
     </windows>
   </os>
