@@ -102,7 +102,7 @@ The collection _Pope Honorius III_ and the shared charter will now appear under 
 
 ## Editing Charters
 
-The heart of the collection environment is an editing application called EditMOM, which consists of a pan-zoom image viewer, a textual XML WYSIWYM editor including Schema-driven inline-markup authoring and live validation. All components are embedded in a dynamic, resizable layout. Use the available markers to resize the layout areas.
+The core of the collection environment is an editing application called _EditMOM_, which consists of an image viewer and a textual XML WYSIWYM editing area. All areas are embedded in a dynamic, resizable layout.
 
 [Bild]
 
@@ -130,15 +130,15 @@ By activating one of the tabs, a form appears to enter data.
 
 ### Indexing with Inline Markup
 
-Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup. The markup behind the editing application is hidden from the user, though. The markup elements are just indicated by some small brackets. Moving the cursor near to such a bracket shows the name of the markup tag in the middle of the editor.
+Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup. The markup behind the editing application is hidden from the user, though. The markup elements are just indicated by some small brackets. Moving the cursor near to such a bracket highlights the current markup hierarchy and shows the name of the markup tag in the middle of the editor.
 
-When the cursor is near a markup , in addition, insertion, deletion and editon of markup attribtes gets possible. Use the bottom-right area to insert new attributes with drag and drop, the trash icon to delete them and the input fields to edit the attribute's values.
+As soon as the cursor is near a markup tag, insertion, deletion and editon of markup attribtes gets possible in addition. The bottom-right area can be used to insert new attributes with drag and drop, to delete attributes with the trash icon and to edit the attribute's values with the input fields.
 
 [Bild]
 
-Authoring of XML documents is risk-free with the EditMOM application since the user needs not take care of XML syntax errors. 
+Authoring of XML documents is risk-free with the EditMOM application since the user needs not take care of the XML syntax behind the editor. 
 
-The indexing follows the code of practice of conventional text processing programs and is menu based. In the middle of the editor there are captions that can be activated through a dropdown menu. The indexing can be made by first marking a specific text passage with the mouse or the keyboard and by further selecting the respective element from the dropdown menu.
+The indexing follows the code of practice of conventional text processing programs and is menu based. In the middle of the editor there are captions that can be activated through a dropdown menu. Markup can be inserted by first marking a specific text passage with the mouse or the keyboard and by further selecting a markup tag from the dropdown menu.
 
 The markup tags are organized in several sections:
 
@@ -147,9 +147,17 @@ The markup tags are organized in several sections:
 * Indexing of features of the original (line break, change of writer, damages etc.)
 * Diplomatic indexing (parts of the form like arenga, narration, dispositio etc.)
 
-There are various markup possibilities available depending on the respective form field, which is currently edited (abstract, transcription, person index, etc.). The respective markup is Schema-driven, which means, the editor application only suggests markup tags that are allowed at a specific cursor position.
+[Bild]
 
-Again, XML authoring is thus risk-free, since the user does not have to know about Schema details when authoring. The editor also is robust against temporary invalidity. For example, if one adds a `date` tag into an abstract field, the Schema expects an attribute `from` and an attribute `to` for this `date` element. The user is informed about such invalidities on the right side of the editor and the user has time to correct the markup by inserting the two attributes with according values. The editor informs the user with a green colored tab caption on the right side as soon as the document is valid again.
+There are many markup tags available depending on the respective form field which is currently edited (abstract, transcription, person index, etc.). The markup suggestions are Schema-driven, which means, the editor application only suggests markup tags that are allowed at a specific cursor position.
+
+Again, XML authoring is thus risk-free, since the user does not have to know about Schema details when authoring. The editor also is robust against temporary invalidity. For example, if one adds a `date` tag into an abstract field, the Schema expects an attribute `from` and an attribute `to` for this `date` element. The user is informed about such invalidities on the right side of the editor and the user has time to correct the markup by inserting the two attributes with according values.
+
+[Bild]
+
+The editor informs the user with a green colored message on the right side as soon as the document is valid again.
+
+[Bild]
 
 A detailed, multi-lingual description of the indexing possiblities of EditMOM is available following this link: [http://monasterium.net/mom/editmom-documentation](http://monasterium.net/mom/editmom-documentation).
 
