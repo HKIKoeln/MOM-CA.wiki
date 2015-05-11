@@ -130,9 +130,11 @@ By activating one of the tabs, a form appears to enter data.
 
 ### Indexing with Inline Markup
 
-Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup. The markup behind the editing application is hidden from the user, though. The markup elements are just indicated by some small brackets. Moving the cursor near to such a bracket highlights the current markup hierarchy and shows the name of the markup tag in the middle of the editor.
+Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup. The markup elements are indicated by small brackets in the WYSIWYM input fields. Moving the cursor near to such a bracket highlights the current markup hierarchy and shows the name of the markup tag in the middle of the editor.
 
-As soon as the cursor is near a markup tag, insertion, deletion and editon of markup attribtes gets possible in addition. The bottom-right area can be used to insert new attributes with drag and drop, to delete attributes with the trash icon and to edit the attribute's values with the input fields.
+[Bild]
+
+As soon as the cursor is near a markup tag, also insertion, deletion and editon of markup attribtes gets possible. The bottom-right area can be used to insert new attributes with drag and drop, to delete attributes with the trash icon and to edit the attribute's values with the input fields.
 
 [Bild]
 
@@ -159,7 +161,7 @@ The editor informs the user with a green colored message on the right side as so
 
 [Bild]
 
-A detailed, multi-lingual description of the indexing possiblities of EditMOM is available following this link: [http://monasterium.net/mom/editmom-documentation](http://monasterium.net/mom/editmom-documentation).
+A detailed, multi-lingual description of the indexing possiblities of _EditMOM_ is available following this link: [http://monasterium.net/mom/editmom-documentation](http://monasterium.net/mom/editmom-documentation).
 
 ## Publishing Collections
 
