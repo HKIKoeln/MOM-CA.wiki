@@ -151,7 +151,7 @@ The markup tags are organized in several sections:
 
 ![Editor Menu](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit6.png)
 
-There are many markup tags available depending on the respective form field which is currently edited (abstract, transcription, person index, etc.). The markup suggestions are Schema-driven, which means, the editor application only suggests markup tags that are allowed at a specific position in the hierarchy.
+There are many markup tags available depending on the respective form field which is currently edited (abstract, transcription, person index, etc.). The markup suggestions are Schema-driven, which means, the editor application only suggests markup tags that are allowed at a specific position in the document.
 
 Again, authoring of structured text is thus risk-free, since the user does not have to know about XML Schema details when authoring. The editor also is robust against temporary invalidity. For example, if one adds a `date` tag into an abstract field, the Schema expects an attribute `from` and an attribute `to` for this `date` element. The user is informed about such invalidities on the right side of the editor and the user has time to correct the markup by inserting the two attributes with according values.
 
