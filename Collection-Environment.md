@@ -134,7 +134,7 @@ Besides the simple insertion of data, texts can also be indexed and enriched wit
 
 [Bild]
 
-As soon as the cursor is near a markup tag, also insertion, deletion and editon of markup attribtes gets possible. The bottom-right area can be used to insert new attributes with drag and drop, to delete attributes with the trash icon and to edit the attribute's values with the input fields.
+As soon as the cursor is near a markup tag, also insertion, deletion and editon of markup attributes gets possible. The bottom-right area can be used to insert new attributes with drag and drop, to delete attributes with the trash icon and to edit the attribute's values with the input fields.
 
 [Bild]
 
