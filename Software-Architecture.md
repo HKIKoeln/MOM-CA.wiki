@@ -15,11 +15,14 @@ The digital library (DL) concept stands for the community and the people behind 
 	In the case of MOM-CA, the organization behind is International Centre for Archival Research (ICARUS). The targeted user community consists of archivists, historians and family researchers mainly, called the Monasterium community (http://www.monasterium.net). The developer community so far is located at Universities of Cologne, Graz and Vienna.
 ### Digital Library System (DLS)
 The digital library system (DLS) is the deployed software system through which the users interact with the digital library []. The MOM-CA DLS can be reached under the following URL: http://www.monasterium.net/mom/home. The MOM-CA DLS in the meantime provides a rich set of functionalities.
-A publication platform to browse and search archival charter fonds and thematic charter collections such as cartularies. The public area of MOM-CA includes interfaces for data export in OAI, PDF and XML.
-An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
-An environment for the creation of private charter collections []. The collection environment integrates an XML WYSIWYM editor and a palaeographic image annotation tool.
+* A publication platform to browse and search archival charter fonds and thematic charter collections such as cartularies. The public area of MOM-CA includes interfaces for data export in OAI, PDF and XML.
+* An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
+* An environment for the creation of private charter collections []. The collection environment integrates an XML WYSIWYM editor and a palaeographic image annotation tool.
+
 All presentation pages and all collaborative tools are connected to a uniform collaborative internationalisation system. All application messages can be translated online in MOM-CA and are immediately visible. The tools and pages are also embedded in a uniform user and role management system and a redactory system that can be administered with MOM-CA.
+
 The source code of the MOM-CA DLS can be found here: ???
+
 ### Digital Library Framework (DLF)
 The digital library framework (DLF) is a generic software system providing the appropriate software framework that, on the one hand, offers fundamental facilities to produce and administer a digital library system; and on the other hand offers some kind of plug-in system to integrate additional specialized facilities into a digital library system.
 	MOM-CA implements such a framework by firstly using a native XML database, the so called eXist Native XML Database, and by secondly . As fundamental facilities, MOM-CA offers. The XRX represents the that serves as
