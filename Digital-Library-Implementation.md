@@ -18,13 +18,15 @@ The choosen [digital library reference model](http://bscw.research-infrastructur
 
 ### Digital Library (DL)
 
-The digital library (DL) concept stands for the community and the people behind a digital library. It is a real or virtual organization that comprehensively collects, manages and preserves rich digital content of defined quality for the long depth of time, analyzes user requirements and offers specialised functionality on the provided content to its targeted user community [].
-	In the case of MOM-CA, the organization behind is International Centre for Archival Research (ICARUS). The targeted user community consists of archivists, historians and family researchers mainly, called the Monasterium community (http://www.monasterium.net). The developer community so far is located at Universities of Cologne, Graz and Vienna.
+The concept _Digital Library (DL)_ stands for the community and the people behind a digital library. According to the _DLRM_, it is a real or virtual organization that comprehensively collects, manages and preserves rich digital content of defined quality for the long depth of time, analyzes user requirements and offers specialised functionality on the provided content to its targeted user community.
+
+In the case of MOM-CA, the organization behind is [International Centre for Archival Research (ICARUS)](http://icar-us.eu/). The targeted user community consists of archivists, historians and family researchers mainly and is called [Monasterium.net](http://www.monasterium.net). The developer community so far is located at Universities of Cologne, Graz and Vienna.
 
 ### Digital Library System (DLS)
 
-The digital library system (DLS) is the deployed software system through which the users interact with the digital library []. The MOM-CA DLS can be reached under the following URL: http://www.monasterium.net/mom/home. The MOM-CA DLS in the meantime provides a rich set of functionalities.
-* A publication platform to browse and search archival charter fonds and thematic charter collections such as cartularies. The public area of MOM-CA includes interfaces for data export in OAI, PDF and XML.
+According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ in contrast to the _MOM-CA DL_ can be reached under the following URL: http://www.monasterium.net/mom/home. The _MOM-CA DLS_ in the meantime provides a rich set of functionalities. In the following, the links point to the GitHub source code directory where the functionality is implemented.
+
+* A publication platform to browse and search archival description, charter fonds and charter collections and individual charters. The public area of MOM-CA besides HTML includes interfaces for data export in OAI, PDF and XML.
 * An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
 * An environment for the creation of private charter collections []. The collection environment integrates an XML WYSIWYM editor and a palaeographic image annotation tool.
 
