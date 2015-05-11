@@ -175,4 +175,4 @@ Optionally it is possible to choose between your own version of a charter descri
 
 ![Choose charter description](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-publish1.png)
 
-This feature was integrated because it is not always necessary, from a user's point of view, to create a completely new description for each charter of a thematic collection. Sometimes it is simply enough to link the charter description provided by the archive.
+This feature was integrated because it is not always necessary, from a user's point of view, to create a completely new description for each charter of a thematic collection. Sometimes it is simply enough to link the existing charter description provided by the archive.
