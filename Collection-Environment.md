@@ -130,7 +130,7 @@ By activating one of the tabs, a form appears to enter data.
 
 ### Indexing with Inline Markup
 
-Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup with the help of a Qhat-You-See-Is-What-You-Mean (WYSIWYM) control. The markup elements are indicated by small brackets in a WYSIWYM input field. Moving the cursor near to such a bracket highlights the current markup hierarchy and shows the name of the markup tag in the middle of the editor.
+Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup with the help of a What-You-See-Is-What-You-Mean (WYSIWYM) control. The markup elements are indicated by small brackets in a WYSIWYM input field. Moving the cursor near to such a bracket highlights the current markup hierarchy and shows the name of the markup tag in the middle of the editor.
 
 ![WYSIWYM Markup](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit4.png)
 
