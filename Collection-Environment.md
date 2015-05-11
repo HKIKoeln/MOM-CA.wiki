@@ -140,7 +140,7 @@ As soon as the cursor is near a markup tag, also insertion, deletion and editon 
 
 Authoring of structured documents is risk-free with the EditMOM application since the user needs not take care of the XML syntax in the background of the editor. 
 
-The authoring process follows the code of practice of conventional text processing programs and is menu based. In the middle of the editor there are captions that can be activated through a dropdown menu. Markup can be inserted by first marking a specific text passage with the mouse or the keyboard and by further selecting a markup tag from the dropdown menu.
+The authoring process follows conventional text processing programs since it is menu-based. In the middle of the editor there are captions that can be activated through a dropdown menu. Markup can be inserted by first marking a specific text passage with the mouse or the keyboard and by further selecting a markup tag from the dropdown menu.
 
 The markup tags are organized in several sections:
 
