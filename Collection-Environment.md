@@ -114,7 +114,7 @@ The top area provides a viewer for the free mouse-based panning and zooming of i
 
 ### Textual Edition
 
-The textual editing area on the bottom left is organized in five sections, which are represented by the following tabs:
+The textual editing area on the bottom left is organized in five sections organized by the following tabs:
 
 * **Abstract** (abstract, place of issuing, date of issuing)
 * **Transcription**
