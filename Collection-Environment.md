@@ -167,7 +167,9 @@ A detailed, multi-lingual description of the indexing possiblities of _EditMOM_ 
 
 Up to here, all modifications on collections and charters happened in the private user space, which is not visible for the public and also not visible for other users of MOM-CA, except the charters and collections shared with other users. Publishing is straighforward by clicking on button `Publish "Pope Honorius III"`. A dialog appears.
 
-Click on `Publish now` to publish the collection. Depending on the size of the collection, the publish process may take some time. The collection now appears in the public space of MOM-CA which you can reach following the link in the breadcrumb.
+A preview of the charter collection is available following the link in the breadcrumb. The preview shows the collection in exactly the same way as it will look like after publication.
+
+Click on `Publish now` to publish the collection. Depending on the size of the collection, the publish process may take some time. The collection now appears in the public space of MOM-CA.
 
 Optionally it is possible to choose between your own version of a charter description and an existing version when publishing a collection. Use the respective buttons to switch between the versions.
 
