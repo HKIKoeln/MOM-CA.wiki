@@ -169,7 +169,7 @@ Up to here, all modifications on collections and charters happened in the privat
 
 A preview of the charter collection is available following the link in the breadcrumb. The preview shows the collection in exactly the same way as it will look like after publication.
 
-Click on `Publish now` to publish the collection. Depending on the size of the collection, the publish process may take some time. The collection now appears in the public space of MOM-CA.
+Click on `Publish now` to publish the collection. Depending on the size of the collection, the publish process may take some time. The collection now appears in the public space of MOM-CA to be found here: [http://monasterium.net/mom/collections](http://monasterium.net/mom/collections)
 
 Optionally it is possible to choose between your own version of a charter description and an existing version when publishing a collection. Use the respective buttons to switch between the versions.
 
