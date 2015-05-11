@@ -11,13 +11,15 @@ The MOM-CA platform from the outset of the year 2006 was intended to be a [Wiki-
 ### Preliminary Decision
 Since the development of MOM-CA besides others took place within the EU-funded project _European Network on Archival Cooperation (ENArC)_, in the following, also a [EU-funded Digital Library Reference Model (2011)](http://bscw.research-infrastructures.eu/pub/bscw.cgi/d222816/D3.2b%20Digital%20Library%20Reference%20Model.pdf) is used to describe the overall architecture of the MOM-CA software. To use a digital library model for the description of the software architecture is a pragmatic choice, since the theoretical discourse about digital libraries is older and more extensive than the one about digital archives or virtual research environments and thus, so to say, is most helpful to describe a collaborative repository system. The difference between a digital library, a digital archive and a virtual research environment anyway is seen as blurry [in the relevant theoretical discourse](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.404.6517&rep=rep1&type=pdf).
 
-The choosen [digital library reference model](http://bscw.research-infrastructures.eu/pub/bscw.cgi/d222816/D3.2b%20Digital%20Library%20Reference%20Model.pdf), DLRM called from now on, uses three overall concepts to describe the architecture for systems such as MOM-CA:
-* The Digital Library (DL)
-* The Digital Library System (DLS)
-* The Digital Library Framework (DLF)
+The choosen [digital library reference model](http://bscw.research-infrastructures.eu/pub/bscw.cgi/d222816/D3.2b%20Digital%20Library%20Reference%20Model.pdf), DLRM called from now on, uses three overall concepts to describe systems such as MOM-CA:
++ Digital Library (DL)
++ Digital Library System (DLS)
++ Digital Library Framework (DLF)
 
-## MOM-CA described with the DELOS Digital Library Model
+## MOM-CA described with a Digital Library Reference Model
+
 ### Digital Library (DL)
+
 The digital library (DL) concept stands for the community and the people behind a digital library. It is a real or virtual organization that comprehensively collects, manages and preserves rich digital content of defined quality for the long depth of time, analyzes user requirements and offers specialised functionality on the provided content to its targeted user community [].
 	In the case of MOM-CA, the organization behind is International Centre for Archival Research (ICARUS). The targeted user community consists of archivists, historians and family researchers mainly, called the Monasterium community (http://www.monasterium.net). The developer community so far is located at Universities of Cologne, Graz and Vienna.
 ### Digital Library System (DLS)
