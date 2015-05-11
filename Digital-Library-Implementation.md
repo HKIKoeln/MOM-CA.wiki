@@ -11,7 +11,7 @@ The MOM-CA platform from the outset of the year 2006 was intended to be a [Wiki-
 ### Preliminary Decision
 Since the development of MOM-CA besides others took place within the EU-funded project _European Network on Archival Cooperation (ENArC)_, in the following, also a [EU-funded Digital Library Reference Model (2011)](http://bscw.research-infrastructures.eu/pub/bscw.cgi/d222816/D3.2b%20Digital%20Library%20Reference%20Model.pdf) is used to describe the overall architecture of the MOM-CA software. To use a digital library model for the description of the software architecture is a pragmatic choice, since the theoretical discourse about digital libraries is older and more extensive than the one about digital archives or virtual research environments and thus, so to say, is most helpful to describe a collaborative repository system. The difference between a digital library, a digital archive and a virtual research environment anyway is seen as blurry [in the relevant theoretical discourse](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.404.6517&rep=rep1&type=pdf).
 
-The choosen [digital library reference model](http://bscw.research-infrastructures.eu/pub/bscw.cgi/d222816/D3.2b%20Digital%20Library%20Reference%20Model.pdf), DLRM called from now on, uses three overall concepts to describe systems such as MOM-CA:
+The choosen [digital library reference model](http://bscw.research-infrastructures.eu/pub/bscw.cgi/d222816/D3.2b%20Digital%20Library%20Reference%20Model.pdf), _DLRM_ called from now on, uses three overall concepts to describe systems such as MOM-CA:
 + Digital Library (DL)
 + Digital Library System (DLS)
 + Digital Library Framework (DLF)
