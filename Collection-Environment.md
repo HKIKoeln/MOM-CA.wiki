@@ -104,13 +104,13 @@ The collection _Pope Honorius III_ and the shared charter will now appear under 
 
 The core of the collection environment is an editing application called _EditMOM_, which consists of an image viewer and a textual XML WYSIWYM editing area. All areas are embedded in a dynamic, resizable layout.
 
-[Bild]
+![Dynamic Layout](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit1.png)
 
 ### Pan-Zoom Image Viewer
 
 The top area provides a viewer for the free mouse-based panning and zooming of images. Navigation buttons on the right are provided to switch between the recto and the verso of a charter.
 
-[Bild]
+![Image Navigation](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit2.png)
 
 ### Textual Edition
 
@@ -126,19 +126,19 @@ The textual editing area on the bottom left is organized in five sections, which
 
 By activating one of the tabs, a form appears to enter data.
 
-[Bild]
+![Editor Tabs](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit3.png)
 
 ### Indexing with Inline Markup
 
 Besides the simple insertion of data, texts can also be indexed and enriched with inline-markup with the help of a Qhat-You-See-Is-What-You-Mean (WYSIWYM) control. The markup elements are indicated by small brackets in a WYSIWYM input field. Moving the cursor near to such a bracket highlights the current markup hierarchy and shows the name of the markup tag in the middle of the editor.
 
-[Bild]
+![WYSIWYM Markup](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit4.png)
 
 As soon as the cursor is near a markup tag, also insertion, deletion and editon of markup attributes gets possible. The bottom-right area can be used to insert new attributes with drag and drop, to delete attributes with the trash icon and to edit the attribute's values with the input fields.
 
-[Bild]
+![Attribute Edition](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit5.png)
 
-Authoring of XML documents is risk-free with the EditMOM application since the user needs not take care of the XML syntax behind the editor. 
+Authoring of structured documents is risk-free with the EditMOM application since the user needs not take care of the XML syntax in the background of the editor. 
 
 The indexing follows the code of practice of conventional text processing programs and is menu based. In the middle of the editor there are captions that can be activated through a dropdown menu. Markup can be inserted by first marking a specific text passage with the mouse or the keyboard and by further selecting a markup tag from the dropdown menu.
 
@@ -149,19 +149,19 @@ The markup tags are organized in several sections:
 * Indexing of features of the original (line break, change of writer, damages etc.)
 * Diplomatic indexing (parts of the form like arenga, narration, dispositio etc.)
 
-[Bild]
+![Editor Menu](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit6.png)
 
-There are many markup tags available depending on the respective form field which is currently edited (abstract, transcription, person index, etc.). The markup suggestions are Schema-driven, which means, the editor application only suggests markup tags that are allowed at a specific cursor position.
+There are many markup tags available depending on the respective form field which is currently edited (abstract, transcription, person index, etc.). The markup suggestions are Schema-driven, which means, the editor application only suggests markup tags that are allowed at a specific position in the hierarchy.
 
-Again, XML authoring is thus risk-free, since the user does not have to know about Schema details when authoring. The editor also is robust against temporary invalidity. For example, if one adds a `date` tag into an abstract field, the Schema expects an attribute `from` and an attribute `to` for this `date` element. The user is informed about such invalidities on the right side of the editor and the user has time to correct the markup by inserting the two attributes with according values.
+Again, authoring of structured text is thus risk-free, since the user does not have to know about XML Schema details when authoring. The editor also is robust against temporary invalidity. For example, if one adds a `date` tag into an abstract field, the Schema expects an attribute `from` and an attribute `to` for this `date` element. The user is informed about such invalidities on the right side of the editor and the user has time to correct the markup by inserting the two attributes with according values.
 
-[Bild]
+![Validation Report](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit7.png)
 
 The editor informs the user with a green colored message on the right side as soon as the document is valid again.
 
-[Bild]
-
 A detailed, multi-lingual description of the indexing possiblities of _EditMOM_ is available following this link: [http://monasterium.net/mom/editmom-documentation](http://monasterium.net/mom/editmom-documentation).
+
+![EditMOM Documentation](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/collection-environment-edit8.png)
 
 ## Publishing Collections
 
