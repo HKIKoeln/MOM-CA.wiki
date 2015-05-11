@@ -1,5 +1,4 @@
-# Software Architecture
-## Introduction
+# Introduction
 The Monasterium Collaborative Archive, in short MOM-CA, originally is a digital archive for a specific kind of archival sources that is historically closely related to the monastic environment, that is, for **medieval charters**. The MOM-CA platform from the outset of the year 2006 was intended to be a Wiki-like collaborative system integrating a domain specific charter editor and an appropriate redactory system []. Later on, MOM-CA was influenced by the upcoming paradigm of so called Virtual Research Environments. Besides the more crowdsourcing oriented ductus of Wiki systems, the focus here was on doing professional research about the charter resources with MOM-CA []. The community behind the Monasterium platform and also the charter repository over the years became larger and larger so that MOM-CA in the meantime can be also called an overall european digital library similar to Europeana [] or Archives Portal Europe [], besides that MOM-CA until today is a repository for a very specific resource only, the before mentioned medieval charters.
 
 Since the development of, In the following, the so called DELOS reference model []--also a EU--is used to describe the overall architecture of the MOM-CA software. To use a digital library model is a pragmatic choice since the theoretical discourse about digital libraries (DLs) is older and more extensive than the one about digital archives or virtual research environments and thus, so to say, is most helpful to design and implement a digital, collaborative repository system. The difference between a digital library, a digital archive and a virtual research environment anyway is seen as blurry in the relevant theoretical discourse [].
@@ -9,7 +8,7 @@ The DELOS digital library reference model uses three overall concepts to describ
 * The Digital Library System (DLS)
 * The Digital Library Framework (DLF)
 
-## MOM-CA and the DELOS model
+# MOM-CA described with the DELOS Digital Library Model
 ### Digital Library (DL)
 The digital library (DL) concept stands for the community and the people behind a digital library. It is a real or virtual organization that comprehensively collects, manages and preserves rich digital content of defined quality for the long depth of time, analyzes user requirements and offers specialised functionality on the provided content to its targeted user community [].
 	In the case of MOM-CA, the organization behind is International Centre for Archival Research (ICARUS). The targeted user community consists of archivists, historians and family researchers mainly, called the Monasterium community (http://www.monasterium.net). The developer community so far is located at Universities of Cologne, Graz and Vienna.
