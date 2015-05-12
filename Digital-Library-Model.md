@@ -59,14 +59,3 @@ DLF =
 ```
 
 MOM-CA is a DL supported by the ICARUS organization, targeted to the Monasterium.net user community and developed by HKI, CCeH and ZIM; MOM-CA is a DLF based on the eXist Native XML Database, following the XRX architecture and adding XRX++ extensions to this architecture. MOM-CA is itself also a deployed collaborative archive system, which has two sibling platforms, VdU and IN.
-
-## Practical Challenges
-
-Digital archive systems can theoretically be explained with the DELOS reference model, although, each system also has its special characteristics and challenges in practice. For MOM-CA, special challenges lie (1) in the data model behind the platform, which is relatively complex and differentiated with respect to the size of the charter repository. (2) The wins from the usage, but also has to deal with modularization problems, since the XML technology stack, in contrast to object-oriented programming languages, is document-centric and offers less powerful modularization possibilities. (3) The XRX architecture is a relatively young architecture, thus there are less conventions how to in the XRX developer community. This is especially for a “living” portal like MOM-CA with partly fast changing user and project needs.
-Challenge 1: Size of the Database and Complexity of the Data Model
-
-Challenge 2: Modularization of Larger-Scale Web Platforms within the Framework of the XML Technology Stack
-
-Challenge 3: Code Evolution within a “Living” Archival Platform
-
-eXist as a Digital Library Framework (DLF)
