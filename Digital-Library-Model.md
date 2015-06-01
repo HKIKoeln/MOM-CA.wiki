@@ -24,7 +24,7 @@ In the case of MOM-CA, the organization behind is [International Centre for Arch
 
 ### Digital Library System (DLS)
 
-According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ can be reached here: http://www.monasterium.net/mom/home. The _MOM-CA DLS_ in the meantime provides a rich set of functionalities. In the following, the links point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
+According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in the meantime provides a rich set of functionalities. In the following, the links point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 #### Metadata Repository
 *
