@@ -24,7 +24,7 @@ In the case of MOM-CA, the organization behind is [International Centre for Arch
 
 ### Digital Library System (DLS)
 
-According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ in contrast to the _MOM-CA DL_ can be reached under the following URL: http://www.monasterium.net/mom/home. The _MOM-CA DLS_ in the meantime provides a rich set of functionalities. In the following, the links point to the GitHub source code directory where the functionality is implemented.
+According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ in contrast to the _MOM-CA DL_ can be reached under the following URL: http://www.monasterium.net/mom/home. The _MOM-CA DLS_ in the meantime provides a rich set of functionalities. In the following, the links point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom).
 
 * A publication platform to browse and search archival description, charter fonds and charter collections and individual charters. The public area of MOM-CA besides HTML includes interfaces for data export in OAI, PDF and XML.
 * An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
