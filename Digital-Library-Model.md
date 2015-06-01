@@ -43,25 +43,6 @@ All presentation pages and all collaborative tools are connected to a uniform in
 ### Digital Library Framework (DLF)
 
 The digital library framework (DLF) is a generic software system providing the appropriate software framework that, on the one hand, offers fundamental facilities to produce and administer a digital library system; and on the other hand offers some kind of plug-in system to integrate additional specialized facilities into a digital library system.
-	MOM-CA implements such a framework by firstly using a native XML database, the so called eXist Native XML Database, and by secondly . As fundamental facilities, MOM-CA offers. The XRX represents the that serves as
-	The source code of the digital library framework implemented by MOM-CA can be found here: 
 
-### Summary
-
-The following summary is the shortest possible way to describe what the MOM-CA software is:
-
-```
-DL = 
-  Administrative Organization (ICARUS)
-  User Community (Monasterium.net)
-  Developer Community (CCeH, ZIM, HKI)
-DLS = 
-  Monasterium Collaborative Archive (MOM-CA)
-  Virtuelles deutsches Urkundennetzwerk (VdU)
-  Itinera Nova (IN)
-DLF =
-  eXist Native XML Database
-  XRX, XRX++
-```
-
-MOM-CA is a DL supported by the ICARUS organization, targeted to the Monasterium.net user community and developed by HKI, CCeH and ZIM; MOM-CA is a DLF based on the eXist Native XML Database, following the XRX architecture and adding XRX++ extensions to this architecture. MOM-CA is itself also a deployed collaborative archive system, which has two sibling platforms, VdU and IN.
+MOM-CA implements such a framework by firstly using a native XML database, the so called eXist Native XML Database, and by secondly. As fundamental facilities, MOM-CA offers. The XRX represents the that serves as
+The source code of the digital library framework implemented by MOM-CA can be found here:
