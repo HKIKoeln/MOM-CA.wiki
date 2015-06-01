@@ -37,6 +37,7 @@ According to the _DLRM_, the digital library system (DLS) is the deployed softwa
 * [\[/my/XRX/src/mom/app/charters\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charters)
 * [\[/my/XRX/src/mom/app/collection\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/collection)
 * [\[/my/XRX/src/mom/app/fond\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/fond)
+* [\[/my/XRX/src/mom/app/htdoc\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/htdoc)
 
 #### Redactory System
 * [\[/my/XRX/src/mom/app/EditMOM\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/EditMOM)
@@ -59,6 +60,7 @@ All presentation pages and all collaborative tools are connected to a uniform in
 * [\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth)
 * [\[/my/XRX/src/mom/app/css\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/css)
 * [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data)
+* [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n)
 
 ### Digital Library Framework (DLF)
 
