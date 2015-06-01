@@ -1,4 +1,3 @@
-## MOM-CA
 The _Monasterium Collaborative Archive_, in short _MOM-CA_, is a digital archive platform for the handling of a specific kind of archival sources, for medieval charters.
 
 ## History
