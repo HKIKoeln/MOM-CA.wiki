@@ -1,12 +1,10 @@
-## Introduction
-
-### MOM-CA
+## MOM-CA
 The _Monasterium Collaborative Archive_, in short _MOM-CA_, is a digital archive platform for the handling of a specific kind of archival sources, for medieval charters.
 
-### History
+## History
 The MOM-CA platform from the outset of the year 2006 was intended to be a [Wiki-like collaborative system integrating a domain specific charter editor and an appropriate redactory system](http://old.hki.uni-koeln.de/studium/MA/MA_burkard.pdf). Later on, MOM-CA was influenced by the upcoming paradigm of so called [Virtual Research Environments](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.404.6517&rep=rep1&type=pdf). Besides the more crowdsourcing oriented ductus of Wiki systems, the focus here was on [doing research about charters with MOM-CA](https://github.com/HKIKoeln/MOM-CA/raw/master/wiki/VirtualGermanCharterNetwork.pdf). The community behind the Monasterium platform and also the charter repository over the years became larger and larger so that MOM-CA in the meantime can be also called an overall european digital archive similar to [Archives Portal Europe](https://www.archivesportaleurope.net/), besides that MOM-CA until today is a repository for a very specific resource only, for medieval charters.
 
-### Preliminary Decision
+## Digital Library Reference Model
 Since the development of MOM-CA besides others took place within the EU-funded project [European Network on Archival Cooperation (ENArC)](http://enarc.icar-us.eu/), in the following, also a [EU-funded Digital Library Reference Model](http://bscw.research-infrastructures.eu/pub/bscw.cgi/d222816/D3.2b%20Digital%20Library%20Reference%20Model.pdf) is used to describe the overall architecture of the MOM-CA software. To use a digital library model for the description of the software architecture is a pragmatic choice, since the theoretical discourse about digital libraries is older and more extensive than the one about digital archives or virtual research environments. It is thus most helpful to describe a collaborative repository system like MOM-CA. The difference between a digital library, a digital archive and a virtual research environment anyway is seen as blurry [in the relevant theoretical discourse](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.404.6517&rep=rep1&type=pdf).
 
 The choosen [digital library reference model](http://bscw.research-infrastructures.eu/pub/bscw.cgi/d222816/D3.2b%20Digital%20Library%20Reference%20Model.pdf), _DLRM_ called from now on, uses three overall concepts to describe systems such as MOM-CA:
@@ -14,19 +12,17 @@ The choosen [digital library reference model](http://bscw.research-infrastructur
 + Digital Library System (DLS)
 + Digital Library Framework (DLF)
 
-## Digital Library Reference Model (DLRM)
-
-### Digital Library (DL)
+## Digital Library (DL)
 
 The concept _Digital Library (DL)_ stands for the community and the people behind a digital library. According to the _DLRM_, it is "a real or virtual organization that comprehensively collects, manages and preserves rich digital content of defined quality for the long depth of time, analyzes user requirements and offers specialised functionality on the provided content to its targeted user community".
 
 In the case of MOM-CA, the organization behind is [International Centre for Archival Research (ICARUS)](http://icar-us.eu/). The targeted user community consists of archivists, historians and family researchers mainly and is called _Monasterium.net_ [(http://www.monasterium.net)](http://www.monasterium.net). The people behind this institution and community together with the software developers substantially moved forward the contents and functionalities of MOM-CA.
 
-### Digital Library System (DLS)
+## Digital Library System (DLS)
 
 According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in the meantime provides a rich set of functionalities. In the following, the links point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
-#### Metadata Repository
+### Metadata Repository
 * [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei)
 * [\[/my/XRX/src/mom/app/ead\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ead)
 * [\[/my/XRX/src/mom/app/metadata\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/metadata)
@@ -35,7 +31,7 @@ According to the _DLRM_, the digital library system (DLS) is the deployed softwa
 * [\[/my/XRX/src/mom/app/xlink\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/xlink)
 * [\[/my/XRX/src/mom/app/xml\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/xml)
 
-#### Publication Platform
+### Publication Platform
 * A publication platform to browse and search archival description, charter fonds and charter collections and individual charters. The public area of MOM-CA besides HTML includes interfaces for data export in OAI, PDF and XML.
 * [\[/my/XRX/src/mom/app/archive\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/archive)
 * [\[/my/XRX/src/mom/app/charter\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charter)
@@ -46,24 +42,24 @@ According to the _DLRM_, the digital library system (DLS) is the deployed softwa
 * [\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom)
 * [\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
 
-#### Redactory System
+### Redactory System
 * [\[/my/XRX/src/mom/app/EditMOM\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/EditMOM)
 * [\[/my/XRX/src/mom/app/bookmark\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/bookmark)
 * [\[/my/XRX/src/mom/app/publication\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/publication)
 
-#### Import Environment
+### Import Environment
 * An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
 
-#### Collaborative Collection Environment
+### Collaborative Collection Environment
 An environment for the creation of private charter collections []. The collection environment integrates an XML WYSIWYM editor and a palaeographic image annotation tool.
 * [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal)
 * [\[/my/XRX/src/mom/app/annotation\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/annotation)
 
-#### Paleographic Image Tools
+### Paleographic Image Tools
 * [\[/my/XRX/src/mom/app/crop\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/crop)
 * [\[/my/XRX/src/mom/app/demo-annotation\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/demo-annotation)
 
-#### Basic Functionalities
+### Basic Functionalities
 All presentation pages and all collaborative tools are connected to a uniform internationalisation system. All application messages can be translated online in MOM-CA and are immediately visible. The tools and pages are also embedded in a uniform user and role management system and a redactory system that can be administered with MOM-CA.
 * [\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth)
 * [\[/my/XRX/src/mom/app/css\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/css)
@@ -72,7 +68,7 @@ All presentation pages and all collaborative tools are connected to a uniform in
 * [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal)
 * [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user)
 
-### Digital Library Framework (DLF)
+## Digital Library Framework (DLF)
 
 The digital library framework (DLF) is a generic software system providing the appropriate software framework that, on the one hand, offers fundamental facilities to produce and administer a digital library system; and on the other hand offers some kind of plug-in system to integrate additional specialized facilities into a digital library system.
 
