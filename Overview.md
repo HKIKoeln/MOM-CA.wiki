@@ -42,7 +42,7 @@ According to the _DLRM_, the digital library system (DLS) is the deployed softwa
 #### Collaborative Collection Environment
 An environment for the creation of private charter collections []. The collection environment integrates an XML WYSIWYM editor and a palaeographic image annotation tool.
 
-* [[/my/XRX/src/mom/app/EditMOM]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/EditMOM)
+* [\[/my/XRX/src/mom/app/EditMOM\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/EditMOM)
 
 #### Basic Functionalities
 All presentation pages and all collaborative tools are connected to a uniform internationalisation system. All application messages can be translated online in MOM-CA and are immediately visible. The tools and pages are also embedded in a uniform user and role management system and a redactory system that can be administered with MOM-CA.
