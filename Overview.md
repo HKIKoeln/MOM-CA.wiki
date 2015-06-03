@@ -57,10 +57,10 @@ An environment for the creation of private charter collections []. The collectio
 All basic functionalities in the applications listed here are not implemented by the _MOM-CA DLS_ itself but are inherited by the _MOM-CA DLF_. The listed applications define individual configuration settings and URL forwardings for the _MOM-CA DLS_, though.
 * [\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth) The authentication application _auth_ is responsible for hiding and showing specific functionalities to users according to their roles. The _auth_ application of the _MOM-CA DLF_ does not predefine a specific set of roles. It is generic and each _DLS_ can configure its own role names. Currently there are five roles in use in the case of the _MOM-CA DLS_ [\[/my/XRX/src/mom/app/auth/auth.app.xml\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth/auth.app.xml): _moderator_, _translator_, _html-author_, _user-administrator_ and _metadata-manager_.
 * [\[/my/XRX/src/mom/app/css\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/css) ???
-* [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data) The _data_ application contains configuration settings about the database collection where all user data, metadata and application data of the _MOM-CA DLS_ are stored.
-* [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application contains configuration settings about the languages the _MOM-CA DLS_ is currently translated into, about the default language of the platform and the database collections. It also configures URL forwardings for the widgets and services, with which one can translate all application messages of the MOM-CA plaform. 
-* [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal)
-* [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user)
+* [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data) The _data_ application contains configuration settings for user data, metadata and application data.
+* [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application configures the languages currently in use by the _MOM-CA DLS_ and the default language. It also configures URL forwardings for the widgets and services to translate all application messages of the _MOM-CA DLS_. 
+* [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) ???
+* [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application contains configuration settings and URL forwardings for user data.
 
 ## Digital Library Framework (DLF)
 
