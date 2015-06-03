@@ -23,8 +23,8 @@ According to the _DLRM_, the digital library system (DLS) is the deployed softwa
 
 ### Metadata Repository
 MOM-CA provides all functionalities needed to handle the metadata of charter collections. This includes several XML Schemas: the [Charter Encoding Initiative (CEI)](http://www.cei.lmu.de/index.php) for the description of charters, the [Encoded Archival Description (EAD)](http://www.loc.gov/ead/) for the description of archival fonds and [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) for the encoding of information about archival institutions. Besides that, an OAI interface is provided for metadata exchange and an import environment for metadata ingest.
-* [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei) The cei application does only . 
-* [\[/my/XRX/src/mom/app/ead\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ead)
+* [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei) The _cei_ application includes the _CEI Schema_ only and provides. It is treated as an own application anyway since the number of multi-lingual messages, on the one hand, is high and the multi-lingual messages contained in the Schema also are .
+* [\[/my/XRX/src/mom/app/ead\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ead) The _ead_ application includes the EAD Schema only. It provides no further functionalities but is for the same reasons as the with the _cei_ application.
 * [\[/my/XRX/src/mom/app/metadata\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/metadata)
 * [\[/my/XRX/src/mom/app/migrate\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/migrate)
 * [\[/my/XRX/src/mom/app/oaiinterface\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/oaiinterface)
