@@ -22,8 +22,8 @@ In the case of MOM-CA, the organization behind is [International Centre for Arch
 According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in the meantime provides a rich set of functionalities organized as _Applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 ### Metadata Repository
-MOM-CA provides all functionalities needed to handle digitally encoded charter collections. This includes several XML Schemas: the _Charter Encoding Initiative (CEI)_ for the description of charters, the _Encoded Archival Description (EAD)_ for archival fonds and (EAG) . Besides that, an OAI interface is provided for data exchange and an import environment for data ingest.
-* [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei)
+MOM-CA provides all functionalities needed to handle digitally encoded charter collections. This includes several XML Schemas: the _Charter Encoding Initiative (CEI)_ for the description of charters, the _Encoded Archival Description (EAD)_ for the description of archival fonds and [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) for the description of archival institutions. Besides that, an OAI interface is provided for metadata exchange and an import environment for metadata ingest.
+* [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei) The cei application does only . 
 * [\[/my/XRX/src/mom/app/ead\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ead)
 * [\[/my/XRX/src/mom/app/metadata\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/metadata)
 * [\[/my/XRX/src/mom/app/migrate\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/migrate)
