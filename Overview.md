@@ -15,7 +15,7 @@ The choosen [digital library reference model](http://bscw.research-infrastructur
 
 The concept _Digital Library (DL)_ stands for the community and the people behind a digital library. According to the _DLRM_, it is "a real or virtual organization that comprehensively collects, manages and preserves rich digital content of defined quality for the long depth of time, analyzes user requirements and offers specialised functionality on the provided content to its targeted user community".
 
-In the case of MOM-CA, the organization behind is [International Centre for Archival Research (ICARUS)](http://icar-us.eu/). The targeted user community consists of archivists, historians and family researchers mainly and is called _Monasterium.net_ [(http://www.monasterium.net)](http://www.monasterium.net). The people behind this institution and community together with the software developers substantially moved forward the functionalities of MOM-CA.
+In the case of MOM-CA, the organization behind is [International Centre for Archival Research (ICARUS)](http://icar-us.eu/). The targeted user community consists of archivists, historians and family researchers mainly and is called _Monasterium.net_ [(http://www.monasterium.net)](http://www.monasterium.net). The people behind this institution and community together with the software developers substantially moved forward the functionalities of MOM-CA described here.
 
 ## Digital Library System (DLS)
 
