@@ -54,8 +54,8 @@ An environment for the creation of private charter collections []. The collectio
 * [\[/my/XRX/src/mom/app/publication\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/publication)
 
 ### Basic Functionalities
-All presentation pages and all collaborative tools are connected to a uniform internationalisation system. All application messages can be translated online in MOM-CA and are immediately visible. The tools and pages are also embedded in a uniform user and role management system and a redactory system that can be administered with MOM-CA.
-* [\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth)
+All basic functionalities in the apps listed here are not implemented by the _MOM-CA DLS_ itself but are inherited by the _MOM-CA DLF_. The listed apps define individual configuration settings relevant for the _MOM-CA DLS_, though.
+* [\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth) The authentication application _auth_ is responsible for hiding and showing specific functionalities to users according to their roles. The _auth_ application of the _MOM-CA DLF_ does not predefine a specific set of roles. It is generic and each _DLS_ configures its own role names. Currently there are five roles in use in the case of the _MOM-CA DLS_ [\[/my/XRX/src/mom/app/auth/auth.app.xml\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth/auth.app.xml): moderator, translator, html-author, user-administrator and metadata-manager.
 * [\[/my/XRX/src/mom/app/css\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/css)
 * [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data)
 * [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n)
