@@ -19,9 +19,10 @@ In the case of MOM-CA, the organization behind is [International Centre for Arch
 
 ## Digital Library System (DLS)
 
-According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in the meantime provides a rich set of functionalities, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
+According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in the meantime provides a rich set of functionalities organized as _Applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 ### Metadata Repository
+MOM-CA provides all functionalities needed to handle digitally encoded charter collections. This includes several XML Schemas: the _Charter Encoding Initiative (CEI)_ for the description of charters, the _Encoded Archival Description (EAD)_ for archival fonds and (EAG) . Besides that, an OAI interface is provided for data exchange and an import environment for data ingest.
 * [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei)
 * [\[/my/XRX/src/mom/app/ead\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ead)
 * [\[/my/XRX/src/mom/app/metadata\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/metadata)
@@ -29,7 +30,7 @@ According to the _DLRM_, the digital library system (DLS) is the deployed softwa
 * [\[/my/XRX/src/mom/app/oaiinterface\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/oaiinterface)
 * [\[/my/XRX/src/mom/app/xlink\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/xlink)
 * [\[/my/XRX/src/mom/app/xml\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/xml)
-An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
+* [\[/my/XRX/src/mom/app/ingest\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ingest) An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
 
 ### Publication Platform
 * A publication platform to browse and search archival description, charter fonds and charter collections and individual charters. The public area of MOM-CA besides HTML includes interfaces for data export in OAI, PDF and XML.
