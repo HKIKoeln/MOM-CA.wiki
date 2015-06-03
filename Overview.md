@@ -21,17 +21,6 @@ In the case of MOM-CA, the organization behind is [International Centre for Arch
 
 According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in the meantime provides a rich set of functionalities organized as _Applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
-### Metadata Repository
-MOM-CA provides all functionalities needed to handle the metadata of charter collections. This includes several XML Schemas: the [Charter Encoding Initiative (CEI)](http://www.cei.lmu.de/index.php) for the description of charters, the [Encoded Archival Description (EAD)](http://www.loc.gov/ead/) for the description of archival fonds and [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) for the encoding of information about archival institutions. Besides that, an OAI interface is provided for metadata exchange and an import environment for metadata ingest.
-* [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei) The _cei_ application includes the _CEI Schema_ only. It does not provide any further functionalities. It is treated as an own application, though, since the number of multi-lingual application messages is very high. Each concept contained in the CEI Schema has a multi-lingual label and a multi-lingual description attached. The translation of the messages is organized application-wise.
-* [\[/my/XRX/src/mom/app/ead\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ead) The _ead_ application includes the EAD Schema only. It provides no further functionalities but builds an own application for the same reasons as with the _cei_ application.
-* [\[/my/XRX/src/mom/app/metadata\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/metadata) The _metadata_ application is completely inherited from the _MOM-CA DLF_. See the description below. It only contains some individual configuration settings.
-* [\[/my/XRX/src/mom/app/migrate\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/migrate)
-* [\[/my/XRX/src/mom/app/oaiinterface\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/oaiinterface)
-* [\[/my/XRX/src/mom/app/xlink\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/xlink)
-* [\[/my/XRX/src/mom/app/xml\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/xml)
-* [\[/my/XRX/src/mom/app/ingest\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ingest) An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
-
 ### Publication Platform
 * A publication platform to browse and search archival description, charter fonds and charter collections and individual charters. The public area of MOM-CA besides HTML includes interfaces for data export in OAI, PDF and XML.
 * [\[/my/XRX/src/mom/app/archive\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/archive)
@@ -42,6 +31,15 @@ MOM-CA provides all functionalities needed to handle the metadata of charter col
 * [\[/my/XRX/src/mom/app/htdoc\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/htdoc)
 * [\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom)
 * [\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
+
+### Metadata Repository
+MOM-CA provides all functionalities needed to handle the metadata of charter collections. This includes several XML Schemas: the [Charter Encoding Initiative (CEI)](http://www.cei.lmu.de/index.php) for the description of charters, the [Encoded Archival Description (EAD)](http://www.loc.gov/ead/) for the description of archival fonds and [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) for the encoding of information about archival institutions. Besides that, an OAI interface is provided for metadata exchange and an import environment for metadata ingest.
+* [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei) The _cei_ application includes the _CEI Schema_ only. It does not provide any further functionalities. It is treated as an own application, though, since the number of multi-lingual application messages is very high. Each concept contained in the CEI Schema has a multi-lingual label and a multi-lingual description attached. The translation of the messages is organized application-wise in MOM-CA, which is why it is treated separately.
+* [\[/my/XRX/src/mom/app/ead\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ead) The _ead_ application includes the EAD Schema only. It provides no further functionalities but builds an own application for the same reasons as with the _cei_ application.
+* [\[/my/XRX/src/mom/app/metadata\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/metadata) The _metadata_ application provides basic metadata functionalities such as the handling of public versions or protected draft documents. It is completely inherited from the _MOM-CA DLF_. See the description below.
+* [\[/my/XRX/src/mom/app/migrate\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/migrate)
+* [\[/my/XRX/src/mom/app/oaiinterface\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/oaiinterface)
+* [\[/my/XRX/src/mom/app/ingest\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ingest) An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
 
 ### Collaborative Collection Environment
 An environment for the creation of private charter collections []. The collection environment integrates an XML WYSIWYM editor and a palaeographic image annotation tool.
