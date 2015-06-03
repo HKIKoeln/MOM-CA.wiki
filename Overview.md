@@ -19,7 +19,7 @@ In the case of MOM-CA, the organization behind is [International Centre for Arch
 
 ## Digital Library System (DLS)
 
-According to the _DLRM_, the digital library system (DLS) is the deployed software system through which the users interact with the digital library. The _MOM-CA DLS_ [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in the meantime provides a rich set of functionalities organized in _applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
+According to the _DLRM_, the digital library system (DLS) "is the deployed software system through which the users interact with the digital library". The _MOM-CA DLS_ [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in the meantime provides a rich set of functionalities organized in _applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 ### Publication Platform
 The publication platform contains widgets, services and resources useful to browse and search (a) archival description, (b) charter fonds, (c) charter collections and (d) individual charters. The for platform and archival administrators and thus provides basic forms and widgets for the creation of new MOM-CA archives, fonds or collections as well as for the edition of or for the deletion of such entries.
@@ -59,7 +59,7 @@ All basic functionalities in the applications listed here are not implemented by
 * [\[/my/XRX/src/mom/app/css\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/css) ???
 * [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data) The _data_ application contains configuration settings for user data, metadata and application data.
 * [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application configures the languages currently in use by the _MOM-CA DLS_ and the default language. It also configures URL forwardings for the widgets and services to translate all application messages of the _MOM-CA DLS_. 
-* [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) ???
+* [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application just inherits the _portal_ app of the _MOM-CA DLF_.
 * [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application contains configuration settings and URL forwardings for user data.
 
 ## Digital Library Framework (DLF)
