@@ -29,6 +29,7 @@ According to the _DLRM_, the digital library system (DLS) is the deployed softwa
 * [\[/my/XRX/src/mom/app/oaiinterface\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/oaiinterface)
 * [\[/my/XRX/src/mom/app/xlink\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/xlink)
 * [\[/my/XRX/src/mom/app/xml\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/xml)
+An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
 
 ### Publication Platform
 * A publication platform to browse and search archival description, charter fonds and charter collections and individual charters. The public area of MOM-CA besides HTML includes interfaces for data export in OAI, PDF and XML.
@@ -41,22 +42,17 @@ According to the _DLRM_, the digital library system (DLS) is the deployed softwa
 * [\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom)
 * [\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
 
-### Redactory System
-* [\[/my/XRX/src/mom/app/EditMOM\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/EditMOM)
-* [\[/my/XRX/src/mom/app/bookmark\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/bookmark)
-* [\[/my/XRX/src/mom/app/publication\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/publication)
-
-### Import Environment
-* An import environment for the ingestion of several file formats and data formats such as XML, Excel or SQL-enabled databases. The archival import environment includes an EAG and EAD editor for the handling of institutional metadata and archival finding aid descriptions.
-
 ### Collaborative Collection Environment
 An environment for the creation of private charter collections []. The collection environment integrates an XML WYSIWYM editor and a palaeographic image annotation tool.
 * [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal)
 * [\[/my/XRX/src/mom/app/annotation\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/annotation)
-
-### Paleographic Image Tools
 * [\[/my/XRX/src/mom/app/crop\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/crop)
 * [\[/my/XRX/src/mom/app/demo-annotation\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/demo-annotation)
+
+### Redactory System
+* [\[/my/XRX/src/mom/app/EditMOM\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/EditMOM)
+* [\[/my/XRX/src/mom/app/bookmark\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/bookmark)
+* [\[/my/XRX/src/mom/app/publication\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/publication)
 
 ### Basic Functionalities
 All presentation pages and all collaborative tools are connected to a uniform internationalisation system. All application messages can be translated online in MOM-CA and are immediately visible. The tools and pages are also embedded in a uniform user and role management system and a redactory system that can be administered with MOM-CA.
