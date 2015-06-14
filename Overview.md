@@ -43,21 +43,21 @@ The topmost level is the MOM-CA level to be found in the _mom_ application.
 
 The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ values as defined in the EAD standard, see [http://www.loc.gov/ead/tglib/elements/c.html](http://www.loc.gov/ead/tglib/elements/c.html).
 
-[\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom) The _mom_ application implements the topmost hierarchival level.
+**mom** [\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom) The _mom_ application implements the topmost hierarchival level.
 
-[\[/my/XRX/src/mom/app/archive\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/archive) The _archive_ application . The application uses the [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) standard for data encoding.
+**archive** [\[/my/XRX/src/mom/app/archive\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/archive) The _archive_ application . The application uses the [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) standard for data encoding.
 
-[\[/my/XRX/src/mom/app/charter\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charter)
+**charter** [\[/my/XRX/src/mom/app/charter\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charter)
 
-[\[/my/XRX/src/mom/app/charters\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charters)
+**charters** [\[/my/XRX/src/mom/app/charters\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charters)
 
-[\[/my/XRX/src/mom/app/collection\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/collection)
+**collection** [\[/my/XRX/src/mom/app/collection\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/collection)
 
-[\[/my/XRX/src/mom/app/fond\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/fond)
+**fond** [\[/my/XRX/src/mom/app/fond\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/fond)
 
-[\[/my/XRX/src/mom/app/htdoc\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/htdoc)
+**htdoc** [\[/my/XRX/src/mom/app/htdoc\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/htdoc)
 
-[\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
+**search** [\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
 
 #### 3.1.2 Metadata Repository
 MOM-CA provides all functionalities needed to handle the metadata of charter collections. This includes several XML Schemas: the [Charter Encoding Initiative (CEI)](http://www.cei.lmu.de/index.php) for the description of charters, the [Encoded Archival Description (EAD)](http://www.loc.gov/ead/) for the description of archival fonds and [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) for the encoding of information about archival institutions. Besides that, an OAI interface is provided for metadata exchange and an import environment for metadata ingest.
