@@ -20,7 +20,7 @@ The _DAF_ is used by the _MOM-CA DAS_ itself and by two other platforms:
 
 ### 3.1 Digital Archive System (DAS)
 
-The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) provides a rich set of functionalities for the handling of medieval charters. The functionalities are organized in the form of _applications (app)_ where each application . The currently more than 20 applications can be grouped by four different types of applications:
+The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) provides a rich set of functionalities for the handling of medieval charters. The functionalities are organized in the form of _applications (app)_ where each application has its own source code directory. The currently more than 20 applications can be grouped by four different types of applications:
 * Publication platform applications 
 * Metadata repository applications
 * Collaborative tools
