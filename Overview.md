@@ -65,12 +65,22 @@ An environment for the creation of private charter collections []. The collectio
 * [\[/my/XRX/src/mom/app/publication\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/publication)
 
 #### Basic Functionalities
-All basic functionalities in the applications listed here are not implemented by the _MOM-CA DLS_ itself but are inherited by the _MOM-CA DLF_. The listed applications define individual configuration settings and URL forwardings for the _MOM-CA DLS_, though.
-* [\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth) The authentication application _auth_ is responsible for hiding and showing specific functionalities to users according to their roles. The _auth_ application of the _MOM-CA DLF_ does not predefine a specific set of roles. It is generic and each _DLS_ can configure its own role names. Currently there are five roles in use in the case of the _MOM-CA DLS_ [/my/XRX/src/mom/app/auth/auth.app.xml](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth/auth.app.xml): _moderator_, _translator_, _html-author_, _user-administrator_ and _metadata-manager_.
-* [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data) The _data_ application contains configuration settings relevant for all kinds of data.
-* [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application configures the currently 14 languages in use in the _MOM-CA DLS_ and the default language. It also configures URL forwardings for the widgets and services available to translate all application messages of the _MOM-CA DLS_. 
-* [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application just inherits the _portal_ app of the _MOM-CA DLF_.
-* [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application contains configuration settings for user data and URL forwardings for the several widgets and services for user management, such as registration of new users, storage of account data, a password reset service and so on.
+All basic functionalities listed here are not implemented by the _MOM-CA DAS_ itself but are inherited by the _MOM-CA DLF_.
+
+[\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth) The authentication application _auth_ inherits and configures the auth application of the MOM-CA DAF. Currently there are five roles configured, see [/my/XRX/src/mom/app/auth/auth.app.xml](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth/auth.app.xml):
+* moderator
+* translator
+* html-author
+* user-administrator
+* metadata-manager
+
+[\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data) The _data_ application contains configuration settings relevant for all kinds of data.
+
+[\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application configures the currently 14 languages in use in the _MOM-CA DLS_ and the default language. It also configures URL forwardings for the widgets and services available to translate all application messages of the _MOM-CA DLS_.
+
+[\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application just inherits the _portal_ app of the _MOM-CA DLF_.
+
+[\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application contains configuration settings for user data and URL forwardings for the several widgets and services for user management, such as registration of new users, storage of account data, a password reset service and so on.
 
 ### Digital Archive Framework (DAF)
 
@@ -78,3 +88,5 @@ The digital library framework (DLF) is a generic software system providing the a
 
 MOM-CA implements such a framework by firstly using a native XML database, the so called eXist Native XML Database, and by secondly. As fundamental facilities, MOM-CA offers. The XRX represents the that serves as
 The source code of the digital library framework implemented by MOM-CA can be found here:
+
+is responsible for hiding and showing specific functionalities to users according to their roles. The _auth_ application of the _MOM-CA DLF_ does not predefine a specific set of roles. It is generic and each _DLS_ can configure its own role names. 
