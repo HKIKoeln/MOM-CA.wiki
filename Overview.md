@@ -9,7 +9,7 @@ The MOM-CA software consists of two logical components:
 1. The _MOM-CA Digital Archive System (DAS)_
 2. The _MOM-CA Digital Archive Framework (DAF)_
 
-The _MOM-CA Digital Archive System (DAS)_ implements a rich set of functionalities specialized for the handling of medieval charters. It ist the [deployed software system](http://monasterium.net/mom/home) through which the users can interact with.
+The _MOM-CA Digital Archive System (DAS)_ implements a rich set of functionalities specialized for the handling of medieval charters. It realizes the [deployed software system](http://monasterium.net/mom/home) through which the users of MOM-CA can interact with.
 
 The _MOM-CA Digital Archive Framework (DAF)_ is intended to be a generic software system that, on the one hand, offers fundamental facilities to produce and administer a _Digital Archive System (DAS)_ and, on the other hand, provides a plug-in system to integrate additional, specialized facilities into a _DAS_.
 
