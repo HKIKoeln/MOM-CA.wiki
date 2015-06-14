@@ -94,9 +94,9 @@ All basic functionalities listed here are not implemented by the _MOM-CA DAS_ it
 
 The internationalization system expects. The configured default language is english (eng).
 
-**portal** [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application inherits and configures the _portal_ app of the _MOM-CA DAF_.
+**portal** [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application inherits and [configures](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/portal/portal.app.xml) the _portal_ app of the _MOM-CA DAF_.
 
-**user** [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application inherits and configures the _user_ application of the _MOM-CA DAF_.
+**user** [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application inherits and [configures](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/user/user.app.xml) the _user_ application of the _MOM-CA DAF_.
 
 ### Digital Archive Framework (DAF)
 
