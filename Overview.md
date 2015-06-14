@@ -67,7 +67,7 @@ An environment for the creation of private charter collections []. The collectio
 #### Basic Functionalities
 All basic functionalities listed here are not implemented by the _MOM-CA DAS_ itself but are inherited by the _MOM-CA DLF_.
 
-[\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth) The authentication application _auth_ inherits and configures the auth application of the MOM-CA DAF. Currently there are five roles configured, see [/my/XRX/src/mom/app/auth/auth.app.xml](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth/auth.app.xml):
+[\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth) The authentication application _auth_ inherits and configures the auth application of the MOM-CA DAF. Currently there are [five roles configured](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth/auth.app.xml):
 * moderator
 * translator
 * html-author
