@@ -26,7 +26,7 @@ The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](
 * Collaborative tools
 * Basic functionalities
 
-The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
+The links below point to the GitHub source code directory where the functionality is implemented. The root directory of all applications is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 #### 3.1.1 Publication Platform
 The publication platform contains widgets, services and resources useful to browse and search the MOM-CA charter repository. In addition, it provides basic forms to edit repository entries and to create new entries. The publication platform of MOM-CA is hierarchically organized:
