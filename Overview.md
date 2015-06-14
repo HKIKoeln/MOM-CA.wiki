@@ -11,12 +11,12 @@ The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](
 The publication platform contains widgets, services and resources useful to browse and search the MOM-CA charter repository. In addition, it provides basic forms to edit repository entries and to create new entries. The publication platform of MOM-CA is hierarchically organized:
 
 * The topmost level is the _portal_ level called _mom_.
-* The second level is the _archive_ level which represents the organizational unit of archival institutions in the real world.
-* The third level is the level of archival _fonds_, a central unit to used by archival institutions.
-* The undermost level is the _charter_ level, which corresponds to a single charter description.
-* An additional side level, the _collection_ level, was introduced to that not every charter is . There are also.
+* The second level is the _archive_ level that corresponds to the organizational unit of archival institutions.
+* The third level is the level of archival _fonds_, a central unit used by archival institutions to organize large amounts of charters.
+* The undermost level is the _charter_ level, which corresponds to a single charter and its description.
+* An additional side level, the _collection_ level, is introduced to handle charters that are not part of an archival fond or charters that have, for example in a cartualary.
 
-The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ as defined in the EAD standard, see [http://www.loc.gov/ead/tglib/elements/c.html](http://www.loc.gov/ead/tglib/elements/c.html). Whilst browsing and searching is allowed for the public without restriction, edition and creation of entries is restricted to authenticated users only with special roles attached.
+The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ values as defined in the EAD standard, see [http://www.loc.gov/ead/tglib/elements/c.html](http://www.loc.gov/ead/tglib/elements/c.html). Whilst browsing and searching is allowed for the public without restrictions, edition and creation of repository entries is restricted to authenticated users only with special roles attached.
 
 [\[/my/XRX/src/mom/app/archive\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/archive) The _archive_ application . The application uses the [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) standard for data encoding.
 
