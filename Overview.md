@@ -5,6 +5,7 @@ The MOM-CA platform from the outset of the year 2006 was intended to be a [wiki-
 
 ## Digital Archive
 The MOM-CA software consists of two logical components:
+
 1. The _MOM-CA Digital Archive System (DAS)_
 2. _The MOM-CA Digital Archive Framework (DAF)_
 
