@@ -3,12 +3,14 @@ The _Monasterium Collaborative Archive_, in short _MOM-CA_, is a digital archive
 ## History
 The MOM-CA platform from the outset of the year 2006 was intended to be a [wiki-like collaborative system integrating a domain specific charter editor and an appropriate redactory system](http://old.hki.uni-koeln.de/studium/MA/MA_burkard.pdf). Later on, MOM-CA was influenced by the upcoming paradigm of so called [Virtual Research Environments](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.404.6517&rep=rep1&type=pdf). Besides the more crowdsourcing oriented ductus of wiki systems, the focus here was on [doing research with charters in MOM-CA](https://github.com/HKIKoeln/MOM-CA/raw/master/wiki/VirtualGermanCharterNetwork.pdf). The community behind the Monasterium platform and also the charter repository over the years became larger and larger so that MOM-CA in the meantime can be also called an overall european digital archive similar to [Archives Portal Europe](https://www.archivesportaleurope.net/), besides that MOM-CA until today is a repository for a very specific resource only, for medieval charters.
 
-## Digital Archive
+## Digital Archive Software
 The MOM-CA software consists of two logical components:
 
 1. The _MOM-CA Digital Archive System (DAS)_
 2. _The MOM-CA Digital Archive Framework (DAF)_
 
+The _MOM-CA Digital Archive Framework (DAF)_ is intended to be a generic software system that, on the one hand, offers fundamental facilities to produce and administer a digital library system and, on the other hand, provides a plug-in system to integrate additional features. The _DAF_ is used by and by two other platforms:
+* 
 
 ### Digital Archive System (DAS)
 
@@ -103,8 +105,6 @@ The languages codes should be taken from [ISO 639-2](http://www.loc.gov/standard
 **user** [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application inherits and [configures](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/user/user.app.xml) the _user_ application of the _MOM-CA DAF_.
 
 ### Digital Archive Framework (DAF)
-
-The digital library framework (DLF) is a generic software system providing the appropriate software framework that, on the one hand, offers fundamental facilities to produce and administer a digital library system; and on the other hand offers some kind of plug-in system to integrate additional specialized facilities into a digital library system.
 
 MOM-CA implements such a framework by firstly using a native XML database, the so called eXist Native XML Database, and by secondly. As fundamental facilities, MOM-CA offers. The XRX represents the that serves as
 The source code of the digital library framework implemented by MOM-CA can be found here:
