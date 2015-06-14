@@ -8,18 +8,31 @@ The MOM-CA platform from the outset of the year 2006 was intended to be a [wiki-
 The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in provides a rich set of functionalities organized in _applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 ### Publication Platform
-The publication platform contains widgets, services and resources useful to browse and search the MOM-CA charter repository. In addition, it provides basic forms to edit repository entries and to create new entries. The publication platform is hierarchically organized:
+The publication platform contains widgets, services and resources useful to browse and search the MOM-CA charter repository. In addition, it provides basic forms to edit repository entries and to create new entries. The publication platform of MOM-CA is hierarchically organized:
+
 * The topmost level is the portal level _mom_.
-* The second level is the archive 
-Each level has its own right user roles. Edition and creation of entries is allowed for special user roles only on each level.
-* [\[/my/XRX/src/mom/app/archive\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/archive) The _archive_ application . The application uses the [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) standard for data encoding. 
-* [\[/my/XRX/src/mom/app/charter\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charter)
-* [\[/my/XRX/src/mom/app/charters\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charters)
-* [\[/my/XRX/src/mom/app/collection\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/collection)
-* [\[/my/XRX/src/mom/app/fond\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/fond)
-* [\[/my/XRX/src/mom/app/htdoc\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/htdoc)
-* [\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom)
-* [\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
+* The second level is the _archive_ level which represents the archival institutions in the.
+* The third level is the level of archival _fonds_, a central
+* The undermost level is the _charter_ level
+* An additional side level, the _collection_ level, was introduced to that not every charter is . There are also.
+
+The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ as defined in the EAD standard, see [http://www.loc.gov/ead/tglib/elements/c.html](http://www.loc.gov/ead/tglib/elements/c.html). . Whilst browsing and searching is allowed for the public without restriction, edition and creation of entries is restricted to authenticated users only with special roles attached.
+
+[\[/my/XRX/src/mom/app/archive\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/archive) The _archive_ application . The application uses the [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) standard for data encoding.
+
+[\[/my/XRX/src/mom/app/charter\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charter)
+
+[\[/my/XRX/src/mom/app/charters\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charters)
+
+[\[/my/XRX/src/mom/app/collection\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/collection)
+
+[\[/my/XRX/src/mom/app/fond\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/fond)
+
+[\[/my/XRX/src/mom/app/htdoc\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/htdoc)
+
+[\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom)
+
+[\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
 
 ### Metadata Repository
 MOM-CA provides all functionalities needed to handle the metadata of charter collections. This includes several XML Schemas: the [Charter Encoding Initiative (CEI)](http://www.cei.lmu.de/index.php) for the description of charters, the [Encoded Archival Description (EAD)](http://www.loc.gov/ead/) for the description of archival fonds and [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) for the encoding of information about archival institutions. Besides that, an OAI interface is provided for metadata exchange and an import environment for metadata ingest.
