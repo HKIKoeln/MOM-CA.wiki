@@ -29,19 +29,19 @@ The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](
 The links below point to the GitHub source code directory where the functionality is implemented. The root directory of all applications is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 #### 3.1.1 Publication Platform
-The publication platform applications contain widgets, services and resources to browse and search the MOM-CA charter repository. They also provide basic form-like widgets to edit repository entries and to create new entries, thus, basic functionalities to administer the publication platform.
+The publication platform applications contain widgets, services and resources to browse and search the MOM-CA charter repository. They also provide basic form-like widgets to administer the publication platforme, e.g., widgets to edit repository entries and to create new entries, or widgets and services for role management on the archival level.
 
 What is not visible in the structure of the source code is that some applications of the publication platform are  hierarchically organized actually:
 
 ![Publication Platform](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/software-architecture-publication-platform.png)
 
-* The topmost level is the MOM-CA level to be found in the _mom_ application.
+The topmost level is the MOM-CA level to be found in the _mom_ application. 
 * The second level is the _archive_ level that corresponds to the organizational unit of archival institutions.
 * The third level is the level of archival _fonds_, a central unit used by archival institutions to organize large amounts of charters.
 * The undermost level is the _charter_ level, which corresponds to a single charter and its description.
 * An additional side level, the _collection_ level, is introduced to handle charters that are not part of an archival fond or charters that have, for example in a cartualary.
 
-The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ values as defined in the EAD standard, see [http://www.loc.gov/ead/tglib/elements/c.html](http://www.loc.gov/ead/tglib/elements/c.html). Whilst browsing and searching is allowed for the public without restrictions, edition and creation of repository entries is restricted to authenticated users only with special roles attached.
+The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ values as defined in the EAD standard, see [http://www.loc.gov/ead/tglib/elements/c.html](http://www.loc.gov/ead/tglib/elements/c.html).
 
 [\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom) The _mom_ application implements the topmost hierarchival level.
 
