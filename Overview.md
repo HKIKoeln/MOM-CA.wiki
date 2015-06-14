@@ -67,7 +67,7 @@ An environment for the creation of private charter collections []. The collectio
 #### Basic Functionalities
 All basic functionalities listed here are not implemented by the _MOM-CA DAS_ itself, but are inherited by the _MOM-CA DAF_.
 
-*auth*  
+**auth**  
 [\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth) The authentication application _auth_ inherits and configures the auth application of the MOM-CA DAF. Currently there are [five roles configured](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth/auth.app.xml):
 * moderator
 * translator
@@ -75,16 +75,16 @@ All basic functionalities listed here are not implemented by the _MOM-CA DAS_ it
 * user-administrator
 * metadata-manager
 
-*data*  
+**data**  
 [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data) The _data_ application inherits and configures the _data_ application of the _MOM-CA DAF_.
 
-*i18n*  
+**i18n**  
 [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application inherits and configures the _i18n_ application of the _MOM-CA DAF_. Currently, 14 languages are in use. The default language is english ([more](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/i18n/i18n.app.xml)).
 
-*portal*  
+**portal**  
 [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application inherits and configures the _portal_ app of the _MOM-CA DAF_.
 
-*user*  
+**user**  
 [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application inherits and configures the _user_ application of the _MOM-CA DAF_.
 
 ### Digital Archive Framework (DAF)
