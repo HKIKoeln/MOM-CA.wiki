@@ -22,7 +22,7 @@ The _DAF_ is used by the _MOM-CA DAS_ itself and by two other platforms:
 
 The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in provides a rich set of functionalities organized in _applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
-#### Publication Platform
+#### 3.1.1 Publication Platform
 The publication platform contains widgets, services and resources useful to browse and search the MOM-CA charter repository. In addition, it provides basic forms to edit repository entries and to create new entries. The publication platform of MOM-CA is hierarchically organized:
 
 * The topmost level is the _portal_ level called _mom_.
@@ -49,7 +49,7 @@ The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ v
 
 [\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
 
-#### Metadata Repository
+#### 3.1.2 Metadata Repository
 MOM-CA provides all functionalities needed to handle the metadata of charter collections. This includes several XML Schemas: the [Charter Encoding Initiative (CEI)](http://www.cei.lmu.de/index.php) for the description of charters, the [Encoded Archival Description (EAD)](http://www.loc.gov/ead/) for the description of archival fonds and [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) for the encoding of information about archival institutions. Besides that, an OAI interface is provided for metadata exchange and an import environment for metadata ingest.
 
 [\[/my/XRX/src/mom/app/cei\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/cei) The _cei_ application includes the _CEI Schema_ only. It does not provide any further functionalities. It is treated as an own application, though, since the number of multi-lingual application messages is very high. Each concept contained in the CEI Schema has a multi-lingual label and a multi-lingual description attached. The translation of the messages is organized application-wise in MOM-CA, which is why it is treated separately.
@@ -64,19 +64,17 @@ MOM-CA provides all functionalities needed to handle the metadata of charter col
 
 [\[/my/XRX/src/mom/app/ingest\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/ingest) The _ingest_ application provides a larger set of widgets and services for metadata import. Several initial formats such as XML, Excel or SQL-enabled databases can be automtically tranformed into collections of CEI documents.
 
-#### Collaborative Collection Environment
+#### 3.1.3 Collaborative Tools
 An environment for the creation of private charter collections []. The collection environment integrates an XML WYSIWYM editor and a palaeographic image annotation tool.
 * [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal)
 * [\[/my/XRX/src/mom/app/annotation\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/annotation)
 * [\[/my/XRX/src/mom/app/crop\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/crop)
 * [\[/my/XRX/src/mom/app/demo-annotation\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/demo-annotation)
-
-#### Redactory System
 * [\[/my/XRX/src/mom/app/EditMOM\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/EditMOM)
 * [\[/my/XRX/src/mom/app/bookmark\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/bookmark)
 * [\[/my/XRX/src/mom/app/publication\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/publication)
 
-#### Basic Functionalities
+#### 3.1.4 Basic Functionalities
 All basic functionalities listed here are not implemented by the _MOM-CA DAS_ itself, but are inherited by the _MOM-CA DAF_.
 
 **auth** [\[/my/XRX/src/mom/app/auth\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth) The authentication application _auth_ inherits and [configures](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/auth/auth.app.xml) the auth application of the MOM-CA DAF. Currently there are five roles configured:
