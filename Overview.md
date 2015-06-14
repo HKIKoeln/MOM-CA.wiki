@@ -13,7 +13,7 @@ The MOM-CA. The _MOM-CA Digital Archive Framework (DAF)_ is intended to be a gen
 * Itinera Nova ([https://github.com/HKIKoeln/ItineraNova](https://github.com/HKIKoeln/ItineraNova))
 * Virtual German Charter Network ([https://github.com/HKIKoeln/VdU](https://github.com/HKIKoeln/VdU))
 
-### MOM-CA Digital Archive System (DAS)
+### Digital Archive System (DAS)
 
 The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in provides a rich set of functionalities organized in _applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
@@ -105,7 +105,7 @@ The languages codes should be taken from [ISO 639-2](http://www.loc.gov/standard
 
 **user** [\[/my/XRX/src/mom/app/user\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/user) The _user_ application inherits and [configures](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/user/user.app.xml) the _user_ application of the _MOM-CA DAF_.
 
-### MOM-CA Digital Archive Framework (DAF)
+### Digital Archive Framework (DAF)
 
 MOM-CA implements such a framework by firstly using a native XML database, the so called eXist Native XML Database, and by secondly. As fundamental facilities, MOM-CA offers. The XRX represents the that serves as
 The source code of the digital library framework implemented by MOM-CA can be found here:
