@@ -92,7 +92,7 @@ All basic functionalities listed here are not implemented by the _MOM-CA DAS_ it
 * slovenscina (slv)
 * slovensky (slk)
 
-The internationalization system expects. The configured default language is english (eng).
+The languages codes should be taken from [ISO 639-2](http://www.loc.gov/standards/iso639-2/php/code_list.php). The configured default language is english (eng).
 
 **portal** [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application inherits and [configures](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/portal/portal.app.xml) the _portal_ app of the _MOM-CA DAF_.
 
