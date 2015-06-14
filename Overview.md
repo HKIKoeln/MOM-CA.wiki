@@ -32,6 +32,7 @@ The links below point to the GitHub source code directory where the functionalit
 The publication platform applications contain widgets, services and resources to browse and search the MOM-CA charter repository. They also provide basic form-like widgets to edit repository entries and to create new entries, thus, basic functionalities to administer the publication platform.
 
 What is not visible in the structure of the source code is that some applications of the publication platform are  hierarchically organized actually:
+
 ![Publication Platform](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/software-architecture-publication-platform.png)
 
 * The topmost level is the MOM-CA level to be found in the _mom_ application.
