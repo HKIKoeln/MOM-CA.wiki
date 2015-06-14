@@ -76,7 +76,24 @@ All basic functionalities listed here are not implemented by the _MOM-CA DAS_ it
 
 **data** [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data) The _data_ application inherits and configures the _data_ application of the _MOM-CA DAF_.
 
-**i18n** [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application inherits and configures the _i18n_ application of the _MOM-CA DAF_. Currently, 14 languages are in use. The default language is english ([more](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/i18n/i18n.app.xml)).
+**i18n** [\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application inherits and [configures](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/i18n/i18n.app.xml) the _i18n_ application of the _MOM-CA DAF_. Currently 14 languages are in use:
+
+* cesky (ces)
+* deutsch (deu)
+* eesti (est)
+* english (eng)
+* español (spa)
+* français (fra)
+* hrvatski (hrv)
+* italiano (ita)
+* magyar (hun)
+* polski (pol)
+* português (por)
+* română (rum)
+* slovenscina (slv)
+* slovensky (slk)
+
+The internationalization system uses . The configured default language is english (eng).
 
 **portal** [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application inherits and configures the _portal_ app of the _MOM-CA DAF_.
 
