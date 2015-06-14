@@ -10,15 +10,17 @@ The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](
 ### Publication Platform
 The publication platform contains widgets, services and resources useful to browse and search the MOM-CA charter repository. In addition, it provides basic forms to edit repository entries and to create new entries. The publication platform of MOM-CA is hierarchically organized:
 
-* The topmost level is the portal level _mom_.
-* The second level is the _archive_ level which represents the archival institutions in the.
-* The third level is the level of archival _fonds_, a central
-* The undermost level is the _charter_ level
+* The topmost level is the _portal_ level called _mom_.
+* The second level is the _archive_ level which represents the organizational unit of archival institutions in the real world.
+* The third level is the level of archival _fonds_, a central unit to used by archival institutions.
+* The undermost level is the _charter_ level, which corresponds to a single charter description.
 * An additional side level, the _collection_ level, was introduced to that not every charter is . There are also.
 
-The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ as defined in the EAD standard, see [http://www.loc.gov/ead/tglib/elements/c.html](http://www.loc.gov/ead/tglib/elements/c.html). . Whilst browsing and searching is allowed for the public without restriction, edition and creation of entries is restricted to authenticated users only with special roles attached.
+The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ as defined in the EAD standard, see [http://www.loc.gov/ead/tglib/elements/c.html](http://www.loc.gov/ead/tglib/elements/c.html). Whilst browsing and searching is allowed for the public without restriction, edition and creation of entries is restricted to authenticated users only with special roles attached.
 
 [\[/my/XRX/src/mom/app/archive\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/archive) The _archive_ application . The application uses the [Encoded Archival Guide (EAG)](http://www.bundesarchiv.de/archivgut_online/standards_werkzeuge/02255/index.html) standard for data encoding.
+
+[\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom) The _mom_ application implements the topmost hierarchival level.
 
 [\[/my/XRX/src/mom/app/charter\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/charter)
 
@@ -29,8 +31,6 @@ The terms "collection" and "fonds" roughly correspond to the _LEVEL attribute_ a
 [\[/my/XRX/src/mom/app/fond\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/fond)
 
 [\[/my/XRX/src/mom/app/htdoc\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/htdoc)
-
-[\[/my/XRX/src/mom/app/mom\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/mom)
 
 [\[/my/XRX/src/mom/app/search\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/search)
 
