@@ -76,7 +76,7 @@ All basic functionalities listed here are not implemented by the _MOM-CA DAS_ it
 
 [\[/my/XRX/src/mom/app/data\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/data) The _data_ application inherits and configures the _data_ application of the _MOM-CA DAF_.
 
-[\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application inherits and configures the _i18n_ application of the _MOM-CA DAF_. Currently, [14 languages are in use. The default language is](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/i18n/i18n.app.xml).
+[\[/my/XRX/src/mom/app/i18n\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/i18n) The _i18n_ application inherits and configures the _i18n_ application of the _MOM-CA DAF_. Currently, 14 languages are in use. The default language is english, [see](https://github.com/HKIKoeln/MOM-CA/blob/master/my/XRX/src/mom/app/i18n/i18n.app.xml).
 
 [\[/my/XRX/src/mom/app/portal\]](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app/portal) The _portal_ application inherits and configures the _portal_ app of the _MOM-CA DAF_.
 
