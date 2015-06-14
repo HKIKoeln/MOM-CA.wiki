@@ -29,7 +29,7 @@ The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](
 The links below point to the GitHub source code directory where the functionality is implemented. The root directory of all applications is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 #### 3.1.1 Publication Platform
-The publication platform contains widgets, services and resources useful to browse and search the MOM-CA charter repository and also provides basic form-like widgets to edit repository entries and to create new entries. The publication platform of MOM-CA is organized hierarchically:
+The publication platform applications contain widgets, services and resources to browse and search the MOM-CA charter repository. They also provide basic form-like widgets to edit repository entries and to create new entries, thus, basic functionalities to administer the publication platform. The publication platform of MOM-CA is organized hierarchically:
 
 * The topmost level is the _portal_ level called _mom_.
 * The second level is the _archive_ level that corresponds to the organizational unit of archival institutions.
