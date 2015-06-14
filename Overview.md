@@ -20,7 +20,13 @@ The _DAF_ is used by the _MOM-CA DAS_ itself and by two other platforms:
 
 ### 3.1 Digital Archive System (DAS)
 
-The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in provides a rich set of functionalities organized in _applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
+The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) provides a rich set of functionalities for the handling of medieval charters. The functionalities are organized in the form of _applications (app)_ where each application . The currently more than 20 applications can be grouped by four different types of applications:
+* Publication platform applications 
+* Metadata repository applications
+* Collaborative tools
+* Basic functionalities
+
+The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
 
 #### 3.1.1 Publication Platform
 The publication platform contains widgets, services and resources useful to browse and search the MOM-CA charter repository. In addition, it provides basic forms to edit repository entries and to create new entries. The publication platform of MOM-CA is hierarchically organized:
