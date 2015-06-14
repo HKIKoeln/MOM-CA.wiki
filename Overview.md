@@ -30,7 +30,7 @@ The links below point to the GitHub source code directory where the functionalit
 
 #### 3.1.1 Publication Platform
 The publication platform applications contain widgets, services and resources to browse and search the MOM-CA charter repository. They also provide basic form-like widgets to edit repository entries and to create new entries, thus, basic functionalities to administer the publication platform. The publication platform of MOM-CA is organized hierarchically:
-
+![Publication Platform](https://raw.githubusercontent.com/HKIKoeln/MOM-CA/master/wiki/software-architecture-publication-platform.png)
 * The topmost level is the _portal_ level called _mom_.
 * The second level is the _archive_ level that corresponds to the organizational unit of archival institutions.
 * The third level is the level of archival _fonds_, a central unit used by archival institutions to organize large amounts of charters.
