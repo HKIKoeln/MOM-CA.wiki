@@ -3,6 +3,9 @@ The _Monasterium Collaborative Archive_, in short _MOM-CA_, is a digital archive
 ## History
 The MOM-CA platform from the outset of the year 2006 was intended to be a [wiki-like collaborative system integrating a domain specific charter editor and an appropriate redactory system](http://old.hki.uni-koeln.de/studium/MA/MA_burkard.pdf). Later on, MOM-CA was influenced by the upcoming paradigm of so called [Virtual Research Environments](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.404.6517&rep=rep1&type=pdf). Besides the more crowdsourcing oriented ductus of wiki systems, the focus here was on [doing research with charters in MOM-CA](https://github.com/HKIKoeln/MOM-CA/raw/master/wiki/VirtualGermanCharterNetwork.pdf). The community behind the Monasterium platform and also the charter repository over the years became larger and larger so that MOM-CA in the meantime can be also called an overall european digital archive similar to [Archives Portal Europe](https://www.archivesportaleurope.net/), besides that MOM-CA until today is a repository for a very specific resource only, for medieval charters.
 
+## Digital Archive
+
+
 ### Digital Archive System (DAS)
 
 The MOM-CA Digital Archive System (DAS) [(http://www.monasterium.net/mom/home)](http://www.monasterium.net/mom/home) in provides a rich set of functionalities organized in _applications (app)_, which are outlined here. The links below point to the GitHub source code directory where the functionality is implemented. The root directory is [/my/XRX/src/mom/app](https://github.com/HKIKoeln/MOM-CA/tree/master/my/XRX/src/mom/app).
